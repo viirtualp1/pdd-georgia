@@ -1,0 +1,9 @@
+allowBuilds:
+  '@parcel/watcher': true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+  vue-demi: true
+# typescript-eslint and vue-tsc don't support TypeScript 7 yet.
+overrides:
+  typescript: ^6.0.3

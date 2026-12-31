@@ -1,0 +1,190 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+@import "@fontsource-variable/finlandica-text";
+@import "@fontsource-variable/finlandica-headline";
+
+/* Every browser on iPhone and iPad runs on WebKit, the only engine with this property. */
+@custom-variant ios {
+  @supports (-webkit-touch-callout: none) {
+    @slot;
+  }
+}
+
+@theme static {
+  --radius-sheet: 2.25rem;
+  --font-sans: "Finlandica Text Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Finlandica Headline Variable", "Finlandica Text Variable", ui-sans-serif, sans-serif;
+}
+
+:root {
+  --ui-radius: 0.25rem;
+  --ui-primary: black;
+  --ui-text: var(--ui-color-neutral-800);
+  --ui-success: var(--ui-color-success-700);
+  --ui-error: var(--ui-color-error-600);
+
+  --scene-ground: var(--ui-color-neutral-100);
+  --scene-road: var(--ui-color-neutral-500);
+  --scene-tree: var(--ui-color-neutral-200);
+  --scene-tree-light: var(--ui-color-neutral-300);
+}
+
+.dark {
+  --ui-primary: white;
+  --ui-text: var(--ui-color-neutral-200);
+  --ui-bg: var(--ui-color-neutral-950);
+  --ui-bg-muted: var(--ui-color-neutral-900);
+  --ui-bg-elevated: var(--ui-color-neutral-900);
+  --ui-success: var(--ui-color-success-400);
+  --ui-error: var(--ui-color-error-400);
+
+  --scene-ground: var(--ui-color-neutral-900);
+  --scene-road: var(--ui-color-neutral-700);
+  --scene-tree: var(--ui-color-neutral-800);
+  --scene-tree-light: var(--ui-color-neutral-700);
+}
+
+@supports (-webkit-touch-callout: none) {
+  /* The system style follows the text size chosen in iOS settings, spacing stays the same. */
+  html {
+    font: -apple-system-body;
+  }
+
+  :root {
+    --spacing: 4px;
+    --radius-sheet: 44px;
+    --font-sans: -apple-system, system-ui, sans-serif;
+    --font-display: -apple-system, system-ui, sans-serif;
+    --tracking-tight: 0;
+
+    /* iOS text styles in points, where 17 is Body: Tab label, Subheadline, Body, Title 3, 2, 1, Large Title. */
+    --text-xs: calc(11rem / 17);
+    --text-sm: calc(15rem / 17);
+    --text-base: 1rem;
+    --text-base--line-height: calc(22 / 17);
+    --text-lg: 1rem;
+    --text-lg--line-height: calc(22 / 17);
+    --text-xl: calc(20rem / 17);
+    --text-2xl: calc(22rem / 17);
+    --text-2xl--line-height: calc(28 / 22);
+    --text-3xl: calc(28rem / 17);
+    --text-4xl: 2rem;
+    --text-4xl--line-height: calc(41 / 34);
+
+    --ui-radius: 9px;
+    --ui-bg-elevated: rgb(120 120 128 / 0.12);
+
+    --glass-color: white;
+    --glass-opacity: 62%;
+    --glass-sheet-opacity: 82%;
+    --glass-highlight: rgb(255 255 255 / 0.9);
+    --glass-edge: rgb(0 0 0 / 0.08);
+    --glass-shadow: rgb(0 0 0 / 0.12);
+  }
+
+  .dark {
+    --ui-bg: black;
+    --ui-bg-elevated: rgb(120 120 128 / 0.28);
+
+    --glass-color: rgb(38 38 40);
+    --glass-highlight: rgb(255 255 255 / 0.22);
+    --glass-edge: rgb(255 255 255 / 0.1);
+    --glass-shadow: rgb(0 0 0 / 0.5);
+  }
+
+  @media (prefers-reduced-transparency: reduce) {
+    :root {
+      --glass-opacity: 100%;
+      --glass-sheet-opacity: 100%;
+    }
+  }
+
+  @media (prefers-contrast: more) {
+    :root {
+      --glass-opacity: 100%;
+      --glass-sheet-opacity: 100%;
+      --glass-edge: var(--ui-text-highlighted);
+    }
+  }
+}
+
+/* The controls that float above the content. Safari has no refraction, so this is blur, light and a bright rim. */
+@utility glass {
+  background-color: color-mix(in srgb, var(--glass-color) var(--glass-opacity), transparent);
+  -webkit-backdrop-filter: blur(14px) saturate(1.8);
+  backdrop-filter: blur(14px) saturate(1.8);
+  box-shadow:
+    inset 1px 1px 0.5px -0.5px var(--glass-highlight),
+    inset -1px -1px 0.5px -0.5px var(--glass-highlight),
+    0 0 0 0.5px var(--glass-edge),
+    0 8px 28px var(--glass-shadow);
+}
+
+@utility glass-sheet {
+  --initial-transform: calc(100% + 1rem);
+
+  background-color: color-mix(in srgb, var(--glass-color) var(--glass-sheet-opacity), transparent);
+  -webkit-backdrop-filter: blur(30px) saturate(1.8);
+  backdrop-filter: blur(30px) saturate(1.8);
+  box-shadow:
+    inset 1px 1px 0.5px -0.5px var(--glass-highlight),
+    0 0 0 0.5px var(--glass-edge),
+    0 12px 40px var(--glass-shadow);
+}
+
+/* Fades the content out behind floating controls, in place of a solid bar. */
+@utility scroll-edge-top {
+  background: linear-gradient(to bottom, var(--ui-bg) 65%, transparent);
+}
+
+@utility scroll-edge-bottom {
+  background: linear-gradient(to top, var(--ui-bg), transparent);
+}
+
+@utility bottom-floating {
+  bottom: max(calc(env(safe-area-inset-bottom) - 13px), 12px);
+}
+
+@utility pt-safe-* {
+  padding-top: calc(env(safe-area-inset-top) + --spacing(--value(integer)));
+}
+
+@utility pb-safe-* {
+  padding-bottom: calc(env(safe-area-inset-bottom) + --spacing(--value(integer)));
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+.lamp-blink {
+  animation: lamp-blink 1s steps(1) infinite;
+}
+
+@keyframes lamp-blink {
+  50% {
+    opacity: 0.15;
+  }
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.16s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lamp-blink,
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+  }
+}
