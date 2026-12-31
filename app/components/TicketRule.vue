@@ -1,29 +1,29 @@
 <script setup lang="ts">
+import type { LessonCard } from '~/types/content';
+
 const props = defineProps<{
-  topicId: string;
+  rule: LessonCard;
 }>();
-
-const { topicById } = useContent();
-
-const topic = computed(() => topicById.get(props.topicId));
 </script>
 
 <template>
   <UDrawer
-    v-if="topic"
-    :title="topic.title"
+    :title="props.rule.title"
     :handle="false"
     close
   >
     <UButton
-      label="Правила темы"
+      label="Правило"
       color="neutral"
       variant="link"
       size="lg"
       class="px-0"
     />
     <template #body>
-      <LessonCards :cards="topic.cards" />
+      <CardBody
+        :card="props.rule"
+        class="text-lg"
+      />
     </template>
   </UDrawer>
 </template>

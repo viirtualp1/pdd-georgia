@@ -11,6 +11,7 @@ const emit = defineEmits<{
 }>();
 
 const progressStore = useProgressStore();
+const reducedMotion = usePreferredReducedMotion();
 
 // A question answered wrong goes to the end of the queue and comes back in the same run
 // with its options in another order.
@@ -19,6 +20,7 @@ const position = ref(0);
 const selected = ref<number | null>(null);
 const correctIds = ref(new Set<string>());
 const answeredIds = ref(new Set<string>());
+const ruleElement = useTemplateRef('rule');
 
 const question = computed(() => queue.value[position.value]!);
 const isAnswered = computed(() => selected.value !== null);
@@ -68,6 +70,11 @@ onKeyStroke('Enter', event => {
   next();
 });
 
+// The scroll margin leaves room above the rule, so the right option stays in view.
+watch(ruleElement, element => {
+  element?.scrollIntoView({ behavior: reducedMotion.value === 'reduce' ? 'instant' : 'smooth' });
+});
+
 watch(nextPhoto, src => {
   if (src) {
     new Image().src = src;
@@ -94,10 +101,17 @@ watch(nextPhoto, src => {
         :is-revealed="isAnswered"
         @choose="choose"
       />
+      <div
+        v-if="isAnswered && question.rule"
+        ref="rule"
+        class="mt-10 scroll-mt-80"
+      >
+        <LessonCards :cards="[question.rule]" />
+      </div>
     </main>
     <ActionBar
       v-if="isAnswered"
-      is-panel
+      :is-panel="Boolean(question.explanation)"
       class="space-y-3"
       aria-live="polite"
     >
@@ -108,10 +122,6 @@ watch(nextPhoto, src => {
           class="text-muted"
         >{{ question.source }}.</span>
       </p>
-      <TopicRules
-        v-else-if="question.topicId"
-        :topic-id="question.topicId"
-      />
       <UButton
         label="Дальше"
         block

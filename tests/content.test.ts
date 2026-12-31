@@ -22,6 +22,30 @@ describe('bundled content', () => {
     expect(broken).toEqual([]);
   });
 
+  it('explains every ticket with a card of its own topic', () => {
+    const { topicById, tickets, getQuestion } = content;
+    const unexplained = tickets.filter(ticket => {
+      const { rule } = getQuestion(ticketId(ticket.number))!;
+
+      return !rule || !topicById.get(ticket.topic)!.cards.includes(rule);
+    });
+
+    expect(unexplained).toEqual([]);
+  });
+
+  it('gives every card a unique id, some text and only known signs', () => {
+    const { topics, signByCode } = content;
+
+    for (const { id, cards } of topics) {
+      const broken = cards.filter(card =>
+        !(card.text || card.items?.length || card.signs?.length)
+        || card.signs?.some(({ code }) => !signByCode.has(code)));
+
+      expect(new Set(cards.map(card => card.id)).size, id).toBe(cards.length);
+      expect(broken, id).toEqual([]);
+    }
+  });
+
   it('keeps the correct option of a lesson question after shuffling', () => {
     const { topics, getQuestion } = content;
 

@@ -15,7 +15,9 @@ export const SIGN_GROUP_NAMES: Record<SignGroup, string> = {
   prohibition: 'Запрещающие',
   mandatory: 'Предписывающие',
   regime: 'Особый режим',
-  service: 'Сервис'
+  service: 'Сервис',
+  plate: 'Таблички',
+  vehicle: 'На машинах'
 };
 
 const PHOTO_WIDTH = 880;
@@ -58,14 +60,14 @@ export function useContent () {
     return {
       id: ticketId(ticket.number),
       ticketNumber: ticket.number,
-      topicId: ticket.topic,
       text: ticket.text,
       options: ticket.options,
       answer: ticket.answer,
       figures: [],
       photo: ticket.photoHeight
         ? { src: photoUrl(ticket.number), width: PHOTO_WIDTH, height: ticket.photoHeight }
-        : undefined
+        : undefined,
+      rule: topicById.get(ticket.topic)?.cards.find(card => card.id === ticket.card)
     };
   }
 

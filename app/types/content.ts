@@ -1,7 +1,7 @@
 export type FigureKind = 'sign' | 'light' | 'officer' | 'junction' | 'road';
 export type TopicStage = 'yard' | 'city' | 'exam';
 export type TrainerId = 'junction' | 'officer' | 'braking';
-export type SignGroup = 'warning' | 'priority' | 'prohibition' | 'mandatory' | 'regime' | 'service';
+export type SignGroup = 'warning' | 'priority' | 'prohibition' | 'mandatory' | 'regime' | 'service' | 'plate' | 'vehicle';
 
 export interface Figure {
   kind: FigureKind;
@@ -13,10 +13,18 @@ export interface Fact {
   label: string;
 }
 
+export interface SignRow {
+  code: string;
+  text: string;
+}
+
 export interface LessonCard {
+  /** Unique within its topic. */
+  id: string;
   title: string;
   text: string;
   items?: string[];
+  signs?: SignRow[];
   figures: Figure[];
   facts: Fact[];
 }
@@ -53,6 +61,8 @@ export interface Sign {
 export interface Ticket {
   number: number;
   topic: string;
+  /** The lesson card that explains the answer. */
+  card: string;
   text: string;
   options: string[];
   answer: number;
@@ -72,8 +82,8 @@ export interface Question {
   answer: number;
   figures: Figure[];
   ticketNumber?: number;
-  topicId?: string;
   photo?: QuestionPhoto;
   explanation?: string;
+  rule?: LessonCard;
   source?: string;
 }

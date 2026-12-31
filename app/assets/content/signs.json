@@ -14,6 +14,48 @@
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.2\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M30 66V48H48V40H64V34H70V40H72V66Z\" fill=\"#17191c\"/><rect x=\"34\" y=\"51\" width=\"9\" height=\"7\" fill=\"#fff\"/><circle cx=\"38\" cy=\"69\" r=\"5\"/><circle cx=\"51\" cy=\"69\" r=\"5\"/><circle cx=\"65\" cy=\"69\" r=\"5\"/></svg>"
  },
  {
+  "code": "1.3.1",
+  "title": "Однопутная железная дорога",
+  "note": "Рельсов одна пара, шлагбаума нет. Стоит прямо у переезда.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.3.1\"><g transform=\"translate(0 0)\"><path d=\"M8 28 92 72M92 28 8 72\" fill=\"none\" stroke=\"#d5232b\" stroke-width=\"20\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M12 30 88 70M88 30 12 70\" fill=\"none\" stroke=\"#fff\" stroke-width=\"11\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/></g></svg>"
+ },
+ {
+  "code": "1.3.2",
+  "title": "Многопутная железная дорога",
+  "note": "Путей два или больше, шлагбаума нет. Прошёл один поезд, может идти второй.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.3.2\"><g transform=\"translate(0 -18)\"><path d=\"M8 28 92 72M92 28 8 72\" fill=\"none\" stroke=\"#d5232b\" stroke-width=\"20\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M12 30 88 70M88 30 12 70\" fill=\"none\" stroke=\"#fff\" stroke-width=\"11\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/></g><path d=\"M10 88 50 67 90 88\" fill=\"none\" stroke=\"#d5232b\" stroke-width=\"20\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M14 86 50 67 86 86\" fill=\"none\" stroke=\"#fff\" stroke-width=\"11\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "code": "1.4.1",
+  "title": "До переезда далеко: три полосы",
+  "note": "Стоит вне города под первым знаком о переезде, за 150–300 м.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.4.1\"><rect x=\"28\" y=\"2\" width=\"44\" height=\"96\" rx=\"5\" fill=\"#17191c\"/><rect x=\"30.5\" y=\"4.5\" width=\"39\" height=\"91\" rx=\"3\" fill=\"#fff\"/><path d=\"M30.5 44 69.5 22V34L30.5 56Z\" fill=\"#d5232b\"/><path d=\"M30.5 64 69.5 42V54L30.5 76Z\" fill=\"#d5232b\"/><path d=\"M30.5 84 69.5 62V74L30.5 96Z\" fill=\"#d5232b\"/></svg>"
+ },
+ {
+  "code": "1.4.2",
+  "title": "До переезда ближе: две полосы",
+  "note": "Стоит посередине между первым и вторым знаком о переезде.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.4.2\"><rect x=\"28\" y=\"2\" width=\"44\" height=\"96\" rx=\"5\" fill=\"#17191c\"/><rect x=\"30.5\" y=\"4.5\" width=\"39\" height=\"91\" rx=\"3\" fill=\"#fff\"/><path d=\"M30.5 54 69.5 32V44L30.5 66Z\" fill=\"#d5232b\"/><path d=\"M30.5 76 69.5 54V66L30.5 88Z\" fill=\"#d5232b\"/></svg>"
+ },
+ {
+  "code": "1.4.3",
+  "title": "До переезда рядом: одна полоса",
+  "note": "Стоит под вторым знаком о переезде, не ближе 50 м до него.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.4.3\"><rect x=\"28\" y=\"2\" width=\"44\" height=\"96\" rx=\"5\" fill=\"#17191c\"/><rect x=\"30.5\" y=\"4.5\" width=\"39\" height=\"91\" rx=\"3\" fill=\"#fff\"/><path d=\"M30.5 65 69.5 43V55L30.5 77Z\" fill=\"#d5232b\"/></svg>"
+ },
+ {
+  "code": "1.5",
+  "title": "Пересечение с трамвайной линией",
+  "note": "Вне перекрёстка трамвай имеет преимущество. Уступи.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.5\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(50 61) scale(0.72)\"><rect x=\"-24\" y=\"-10\" width=\"48\" height=\"20\" rx=\"3\" fill=\"#17191c\"/><path d=\"M-20-6H-10V1H-20ZM-6-6H6V1H-6ZM10-6H20V1H10Z\" fill=\"#fff\"/><path d=\"M-6-11 0-18 6-11M-9-18H9\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-13\" cy=\"11\" r=\"4\" fill=\"#17191c\"/><circle cx=\"13\" cy=\"11\" r=\"4\" fill=\"#17191c\"/></g></svg>"
+ },
+ {
   "code": "1.6",
   "title": "Пересечение равнозначных дорог",
   "note": "Главной дороги нет: уступаешь тому, кто справа.",
@@ -26,6 +68,13 @@
   "note": "Ты на главной, но кто-то может выехать сбоку. Внимание на перекрёсток.",
   "group": "warning",
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.7.1\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M50 38V76\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path d=\"M33 58H67\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/></svg>"
+ },
+ {
+  "code": "1.7.2",
+  "title": "Примыкание второстепенной дороги",
+  "note": "Ты на главной. Боковая дорога подходит только с одной стороны.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.7.2\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M46 38V76\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"10\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M46 58H66\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"5\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/></svg>"
  },
  {
   "code": "1.8",
@@ -42,6 +91,20 @@
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.9\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"42\" y=\"36\" width=\"16\" height=\"42\" rx=\"5\"/><circle cx=\"50\" cy=\"44\" r=\"5\" fill=\"#d5232b\"/><circle cx=\"50\" cy=\"57\" r=\"5\" fill=\"#f5b700\"/><circle cx=\"50\" cy=\"70\" r=\"5\" fill=\"#1d9a50\"/></svg>"
  },
  {
+  "code": "1.10",
+  "title": "Разводной мост",
+  "note": "Мост могут развести. Этот же знак ставят перед паромом.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.10\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M24 60H38V77H24ZM64 60H76V77H64Z\" fill=\"#17191c\"/><path d=\"M36 60 60 44\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"5\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M40 70Q43 67 46 70T52 70 58 70 63 70M40 76Q43 73 46 76T52 76 58 76 63 76\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "code": "1.11",
+  "title": "Выезд на набережную",
+  "note": "Дорога выходит к берегу. Не проскочи поворот.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.11\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M24 62H46V77H24Z\" fill=\"#17191c\"/><path d=\"M48 72Q52 69 55 72T62 72 69 72 75 72M48 77Q52 74 55 77T62 77 69 77 75 77\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(56 56) rotate(30) scale(.46 .5)\"><path d=\"M-28 8V0L-14-4-6-15H12L20-4 28-1V8Z\" fill=\"#17191c\"/><path d=\"M-9-4-3-11H3V-4ZM6-4V-11H11L16-4Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"9\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"17\" cy=\"9\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/></g></svg>"
+ },
+ {
   "code": "1.12.1",
   "title": "Опасный поворот направо",
   "note": "Крутой поворот или плохой обзор. Сбрось скорость до поворота, а не в нём.",
@@ -49,11 +112,25 @@
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.12.1\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M43 76V62Q43 52 52 47L60 42\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/></svg>"
  },
  {
+  "code": "1.13.1",
+  "title": "Опасные повороты",
+  "note": "Поворотов несколько подряд, первый направо.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.13.1\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M42 77V66Q42 60 48 57L53 54Q58 51 58 46V38\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"8\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
   "code": "1.14",
   "title": "Крутой спуск",
   "note": "Едешь вниз: помогай тормозам пониженной передачей. На узком месте уступаешь тем, кто поднимается.",
   "group": "warning",
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.14\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M28 52 76 76H28Z\" fill=\"#17191c\"/><text x=\"58\" y=\"54\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">12%</text></svg>"
+ },
+ {
+  "code": "1.15",
+  "title": "Крутой подъём",
+  "note": "Заранее выбери передачу, чтобы не остановиться на склоне.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.15\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M72 52V76H24Z\" fill=\"#17191c\"/><text x=\"44\" y=\"55\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">10%</text></svg>"
  },
  {
   "code": "1.16",
@@ -71,10 +148,24 @@
  },
  {
   "code": "1.18",
-  "title": "Искусственная неровность",
+  "title": "Впереди искусственная неровность",
   "note": "Впереди лежачий полицейский.",
   "group": "warning",
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.18\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M27 75Q50 42 73 75Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "1.19",
+  "title": "Выброс гравия",
+  "note": "Камешки летят из-под колёс. Увеличь дистанцию и сбавь.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.19\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(38 68) scale(0.55)\"><path d=\"M-28 8V0L-14-4-6-15H12L20-4 28-1V8Z\" fill=\"#17191c\"/><path d=\"M-9-4-3-11H3V-4ZM6-4V-11H11L16-4Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"9\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"17\" cy=\"9\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/></g><circle cx=\"58\" cy=\"72\" r=\"2\" fill=\"#17191c\"/><circle cx=\"63\" cy=\"67\" r=\"2.4\" fill=\"#17191c\"/><circle cx=\"66\" cy=\"74\" r=\"2\" fill=\"#17191c\"/><circle cx=\"70\" cy=\"69\" r=\"2\" fill=\"#17191c\"/><circle cx=\"60\" cy=\"61\" r=\"1.8\" fill=\"#17191c\"/><circle cx=\"66\" cy=\"61\" r=\"1.6\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "1.20",
+  "title": "Опасная обочина",
+  "note": "Съезжать на обочину рискованно: она мягкая или обрывается.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.20\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(48 60) rotate(12) scale(.62)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#17191c\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g><path d=\"M22 76H52L58 72 78 78H22Z\" fill=\"#17191c\"/></svg>"
  },
  {
   "code": "1.21.1",
@@ -82,6 +173,13 @@
   "note": "Дорога сужается с обеих сторон.",
   "group": "warning",
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.21.1\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M38 76V64L44 54V40M62 76V64L56 54V40\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/></svg>"
+ },
+ {
+  "code": "1.21.2",
+  "title": "Сужение дороги справа",
+  "note": "Линия сдвинута справа: там и пропадает место.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.21.2\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M40 76V40M62 76V64L56 54V40\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/></svg>"
  },
  {
   "code": "1.22",
@@ -92,7 +190,7 @@
  },
  {
   "code": "1.23",
-  "title": "Пешеходный переход",
+  "title": "Впереди пешеходный переход",
   "note": "Предупреждает: переход впереди. Это ещё не сам переход.",
   "group": "warning",
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.23\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(50 62) scale(0.62)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#17191c\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path d=\"M34 78H66\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></svg>"
@@ -105,6 +203,13 @@
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.24\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(41 62) scale(0.5)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#17191c\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g transform=\"translate(60 64) scale(0.46)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#17191c\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g></svg>"
  },
  {
+  "code": "1.25",
+  "title": "Пересечение с велосипедной дорожкой",
+  "note": "Впереди дорогу пересекают велосипедисты.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.25\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(50 64) scale(0.72)\"><g fill=\"none\" stroke=\"#17191c\" stroke-width=\"5\"><circle cx=\"-20\" cy=\"8\" r=\"13\"/><circle cx=\"20\" cy=\"8\" r=\"13\"/><path d=\"M-20 8-8-12H12L20 8M-8-12 1 8H-20M1 8 12-12 10-19H17M-13-17H-4\"/></g></g></svg>"
+ },
+ {
   "code": "1.26",
   "title": "Дорожные работы",
   "note": "Рабочие и техника на дороге. Временные знаки важнее постоянных.",
@@ -112,11 +217,53 @@
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.26\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(45 61) scale(0.55)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#17191c\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path d=\"M53 60 64 76\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M58 76Q66 64 75 76Z\" fill=\"#17191c\"/></svg>"
  },
  {
+  "code": "1.27",
+  "title": "Перегон скота",
+  "note": "Рядом ферма: на дорогу могут выйти коровы или овцы.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.27\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M28 52Q30 48 36 49H58L64 45 72 48 71 53 65 55 62 64V74H58V65H42V74H36V64Q31 62 28 58Z\" fill=\"#17191c\"/><path d=\"M66 45 64 41M70 46 73 42\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "code": "1.28",
+  "title": "Дикие животные",
+  "note": "Рядом лес или заповедник. Вечером и ночью особенно внимательно.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.28\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M33 66 40 55 54 48 58 40 65 41 68 45 62 48 60 57 66 66 63 68 55 60 46 63 40 76 36 75 40 64Z\" fill=\"#17191c\"/><path d=\"M59 40 55 32M61 40 63 31M57 36 53 36M62 36 67 34\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "code": "1.29",
+  "title": "Падение камней",
+  "note": "Возможны камнепад, оползень или лавина. Не останавливайся здесь.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.29\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M76 77H40L54 60 60 52 70 40 76 56Z\" fill=\"#17191c\"/><circle cx=\"56\" cy=\"46\" r=\"3\" fill=\"#17191c\"/><circle cx=\"48\" cy=\"53\" r=\"3.4\" fill=\"#17191c\"/><circle cx=\"42\" cy=\"61\" r=\"3\" fill=\"#17191c\"/><circle cx=\"35\" cy=\"69\" r=\"3.6\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "1.30",
+  "title": "Боковой ветер",
+  "note": "Порыв может сдвинуть машину. Держи руль крепче и сбавь.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.30\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M32 76V46\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M34 45 74 52V60L34 63Z\" fill=\"#17191c\"/><path d=\"M44 47 52 48.5V61.5L44 62ZM60 49.5 67 51V60L60 61Z\" fill=\"#fff\"/></svg>"
+ },
+ {
+  "code": "1.31",
+  "title": "Низколетящие самолёты",
+  "note": "Рядом аэродром. Внезапный гул не должен отвлекать.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.31\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(50 60) rotate(-60)\"><path d=\"M-3-20Q0-25 3-20V-6L22 6V11L3 5V14L9 19V22L0 20-9 22V19L-3 14V5L-22 11V6L-3-6Z\" fill=\"#17191c\"/></g></svg>"
+ },
+ {
   "code": "1.32",
-  "title": "Тоннель",
+  "title": "Приближение к тоннелю",
   "note": "Впереди тоннель: включи фары, не разворачивайся и не сдавай назад.",
   "group": "warning",
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.32\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M30 76V60Q30 44 50 44T70 60V76H62V62Q62 52 50 52T38 62V76Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "1.33",
+  "title": "Затор",
+  "note": "Впереди пробка. Сбавь заранее и подумай об объезде.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.33\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(40 50) scale(0.4)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#17191c\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g><g transform=\"translate(50 58) scale(0.46)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#17191c\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g><g transform=\"translate(61 68) scale(0.52)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#17191c\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g></svg>"
  },
  {
   "code": "1.34",
@@ -124,6 +271,20 @@
   "note": "Опасность, для которой нет отдельного знака.",
   "group": "warning",
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.34\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M45 38H55L53 62H47Z\" fill=\"#17191c\"/><circle cx=\"50\" cy=\"71\" r=\"5\"/></svg>"
+ },
+ {
+  "code": "1.35.1",
+  "title": "Направление поворота",
+  "note": "Крутой поворот направо. Стрелки показывают, куда уходит дорога.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.35.1\"><rect x=\"1\" y=\"34\" width=\"98\" height=\"32\" rx=\"2\" fill=\"#fff\"/><rect x=\"3\" y=\"36\" width=\"94\" height=\"28\" rx=\"0\" fill=\"#d5232b\"/><path d=\"M10 36H19L28 50 19 64H10L19 50Z\" fill=\"#fff\"/><path d=\"M32 36H41L50 50 41 64H32L41 50Z\" fill=\"#fff\"/><path d=\"M54 36H63L72 50 63 64H54L63 50Z\" fill=\"#fff\"/><path d=\"M76 36H85L94 50 85 64H76L85 50Z\" fill=\"#fff\"/></svg>"
+ },
+ {
+  "code": "1.36.1",
+  "title": "Направление поворота на развилке",
+  "note": "Т-образный перекрёсток или развилка: прямо дороги нет.",
+  "group": "warning",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.36.1\"><rect x=\"1\" y=\"34\" width=\"98\" height=\"32\" rx=\"2\" fill=\"#fff\"/><rect x=\"3\" y=\"36\" width=\"94\" height=\"28\" rx=\"0\" fill=\"#d5232b\"/><path d=\"M54 36H63L72 50 63 64H54L63 50Z\" fill=\"#fff\"/><path d=\"M76 36H85L94 50 85 64H76L85 50Z\" fill=\"#fff\"/><path d=\"M24 36H15L6 50 15 64H24L15 50Z\" fill=\"#fff\"/><path d=\"M46 36H37L28 50 37 64H46L37 50Z\" fill=\"#fff\"/></svg>"
  },
  {
   "code": "2.1",
@@ -189,6 +350,41 @@
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.3\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><g transform=\"translate(50 50) scale(1.15)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#17191c\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g></svg>"
  },
  {
+  "code": "3.4",
+  "title": "Движение грузовых автомобилей запрещено",
+  "note": "Закрыто для грузовиков, у которых разрешённая максимальная масса больше указанной.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.4\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><g transform=\"translate(50 50) scale(0.95)\"><rect x=\"-10\" y=\"-17\" width=\"38\" height=\"24\" rx=\"0\" fill=\"#17191c\"/><path d=\"M-28 7V-4L-23-12H-13V7Z\" fill=\"#17191c\"/><path d=\"M-24-4-21-9H-16V-4Z\" fill=\"#fff\"/><circle cx=\"-19\" cy=\"9\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"17\" cy=\"9\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/></g><text x=\"59\" y=\"51\" font-size=\"15\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"inherit\">8т</text></svg>"
+ },
+ {
+  "code": "3.5",
+  "title": "Движение мотоциклов запрещено",
+  "note": "Закрыто для мотоциклов и мопедов.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.5\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><g transform=\"translate(50 50) scale(0.95)\"><g fill=\"none\" stroke=\"#17191c\" stroke-width=\"5\"><circle cx=\"-19\" cy=\"8\" r=\"10\"/><circle cx=\"19\" cy=\"8\" r=\"10\"/><path d=\"M19 8 9-12H2\"/></g><path d=\"M-28-4H-14L-8-9H8L14 0 6 10H-8L-12 2Z\" fill=\"#17191c\"/></g></svg>"
+ },
+ {
+  "code": "3.6",
+  "title": "Движение тракторов запрещено",
+  "note": "Закрыто для тракторов и самоходных машин.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.6\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><g transform=\"translate(50 50) scale(1)\"><path d=\"M-22 6V-6H-6V-20H12V-4H18V8Z\" fill=\"#17191c\"/><path d=\"M-2-16H8V-6H-2Z\" fill=\"#fff\"/><path d=\"M-16-6V-14\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"10\" cy=\"8\" r=\"12\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2.5\"/><circle cx=\"-15\" cy=\"12\" r=\"7\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2.5\"/></g></svg>"
+ },
+ {
+  "code": "3.7",
+  "title": "Движение с прицепом запрещено",
+  "note": "Закрыто для грузовиков и тракторов с прицепом. Буксировать машину тоже нельзя.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.7\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><path d=\"M36 38H74V56H36Z\" fill=\"#17191c\"/><path d=\"M22 58H40\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"58\" cy=\"59\" r=\"7\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2.5\"/></svg>"
+ },
+ {
+  "code": "3.8",
+  "title": "Движение гужевого транспорта запрещено",
+  "note": "Закрыто для повозок, верховых и вьючных животных. Перегонять скот нельзя.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.8\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><path d=\"M24 48 28 36 34 38 38 44H54L56 50 54 64H50V54H38L37 64H33V52L30 46Z\" fill=\"#17191c\"/><path d=\"M56 48H76M60 40V48M60 40H76V48\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"67\" cy=\"57\" r=\"8\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3.5\"/></svg>"
+ },
+ {
   "code": "3.9",
   "title": "Движение на велосипедах запрещено",
   "note": "Закрыто для велосипедов.",
@@ -210,11 +406,60 @@
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.11\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><text x=\"50\" y=\"61\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">5т</text></svg>"
  },
  {
+  "code": "3.12",
+  "title": "Ограничение нагрузки на ось",
+  "note": "Считают вес, который давит на одну ось.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.12\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><text x=\"50\" y=\"49\" font-size=\"25\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">5т</text><path d=\"M28 64H72\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"24\" y=\"55\" width=\"9\" height=\"18\" rx=\"2\" fill=\"#17191c\"/><rect x=\"67\" y=\"55\" width=\"9\" height=\"18\" rx=\"2\" fill=\"#17191c\"/><circle cx=\"50\" cy=\"64\" r=\"6\" fill=\"#17191c\"/></svg>"
+ },
+ {
   "code": "3.13",
   "title": "Ограничение высоты",
   "note": "Нельзя, если машина с грузом выше указанного.",
   "group": "prohibition",
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.13\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><text x=\"50\" y=\"58\" font-size=\"21\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">3,5м</text><path d=\"M50 34 42 20H58ZM50 66 42 80H58Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "3.14",
+  "title": "Ограничение ширины",
+  "note": "Нельзя, если машина с грузом шире указанного.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.14\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><text x=\"50\" y=\"57\" font-size=\"19\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">2,7м</text><path d=\"M30 50 16 42V58ZM70 50 84 42V58Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "3.15",
+  "title": "Ограничение длины",
+  "note": "Нельзя, если машина или автопоезд с грузом длиннее указанного.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.15\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><g transform=\"translate(50 40) scale(0.75)\"><rect x=\"-10\" y=\"-17\" width=\"38\" height=\"24\" rx=\"0\" fill=\"#17191c\"/><path d=\"M-28 7V-4L-23-12H-13V7Z\" fill=\"#17191c\"/><path d=\"M-24-4-21-9H-16V-4Z\" fill=\"#fff\"/><circle cx=\"-19\" cy=\"9\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"17\" cy=\"9\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/></g><text x=\"50\" y=\"72\" font-size=\"15\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">10м</text><path d=\"M36 67 26 61V73ZM64 67 74 61V73Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "3.16",
+  "title": "Ограничение минимальной дистанции",
+  "note": "Держись от передней машины не ближе, чем указано.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.16\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><text x=\"50\" y=\"40\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">70м</text><path d=\"M20 62V52L25 45H36L42 54V62ZM80 62V52L75 45H64L58 54V62Z\" fill=\"#17191c\"/><circle cx=\"28\" cy=\"63\" r=\"4.5\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"38\" cy=\"63\" r=\"3.5\" fill=\"#17191c\"/><circle cx=\"72\" cy=\"63\" r=\"4.5\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"62\" cy=\"63\" r=\"3.5\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "3.17.1",
+  "title": "Таможня",
+  "note": "Без остановки проезжать нельзя.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.17.1\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><rect x=\"17\" y=\"45\" width=\"66\" height=\"10\" rx=\"0\" fill=\"#17191c\"/><text x=\"50\" y=\"39\" font-size=\"14\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">საბაჟო</text><text x=\"50\" y=\"69\" font-size=\"11\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">CUSTOMS</text></svg>"
+ },
+ {
+  "code": "3.17.2",
+  "title": "Опасность",
+  "note": "Впереди авария или другая беда. Дальше ехать нельзя никому.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.17.2\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><rect x=\"17\" y=\"45\" width=\"66\" height=\"10\" rx=\"0\" fill=\"#17191c\"/><text x=\"50\" y=\"39\" font-size=\"12\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">საფრთხე</text><text x=\"50\" y=\"69\" font-size=\"12\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">DANGER</text></svg>"
+ },
+ {
+  "code": "3.17.3",
+  "title": "Контроль",
+  "note": "Остановись у поста: полиция, карантин, граница, оплата проезда.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.17.3\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><rect x=\"17\" y=\"45\" width=\"66\" height=\"10\" rx=\"0\" fill=\"#17191c\"/><text x=\"50\" y=\"40\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">STOP</text><text x=\"50\" y=\"69\" font-size=\"11\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">კონტროლი</text></svg>"
  },
  {
   "code": "3.18.1",
@@ -250,6 +495,13 @@
   "note": "Запрет обгона закончился.",
   "group": "prohibition",
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.21\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"#fff\" stroke=\"#17191c\" stroke-width=\"2\"/><g transform=\"translate(33 52) scale(0.72)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#b9bec4\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g><g transform=\"translate(67 52) scale(0.72)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#b9bec4\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g><path d=\"M15 67 67 15\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M21 73 73 21\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M27 79 79 27\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M33 85 85 33\" stroke=\"#17191c\" stroke-width=\"2.6\"/></svg>"
+ },
+ {
+  "code": "3.22",
+  "title": "Обгон грузовым автомобилям запрещён",
+  "note": "Касается грузовиков тяжелее 3,5 т и тракторов. Легковой обгонять можно.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.22\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><rect x=\"17\" y=\"33\" width=\"27\" height=\"25\" rx=\"0\" fill=\"#d5232b\"/><rect x=\"20\" y=\"60\" width=\"6\" height=\"6\" rx=\"0\" fill=\"#d5232b\"/><rect x=\"35\" y=\"60\" width=\"6\" height=\"6\" rx=\"0\" fill=\"#d5232b\"/><g transform=\"translate(66 52) scale(0.72)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#17191c\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g></svg>"
  },
  {
   "code": "3.24",
@@ -308,6 +560,27 @@
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.31\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"#fff\" stroke=\"#17191c\" stroke-width=\"2\"/><path d=\"M15 67 67 15\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M21 73 73 21\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M27 79 79 27\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M33 85 85 33\" stroke=\"#17191c\" stroke-width=\"2.6\"/></svg>"
  },
  {
+  "code": "3.32",
+  "title": "Опасные грузы запрещены",
+  "note": "Закрыто для машин с опасным грузом.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.32\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><g transform=\"translate(50 48) scale(1)\"><rect x=\"-17\" y=\"-20\" width=\"34\" height=\"30\" rx=\"0\" fill=\"#ef7d1a\"/><rect x=\"-17\" y=\"13\" width=\"34\" height=\"3\" rx=\"0\" fill=\"#17191c\"/><rect x=\"-13\" y=\"10\" width=\"3\" height=\"5\" rx=\"0\" fill=\"#17191c\"/><rect x=\"10\" y=\"10\" width=\"3\" height=\"5\" rx=\"0\" fill=\"#17191c\"/><circle cx=\"-12\" cy=\"18\" r=\"4.5\" fill=\"#17191c\"/><circle cx=\"12\" cy=\"18\" r=\"4.5\" fill=\"#17191c\"/></g></svg>"
+ },
+ {
+  "code": "3.33",
+  "title": "Взрывчатые и горючие грузы запрещены",
+  "note": "Закрыто для машин с тем, что взрывается или легко загорается.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.33\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><g transform=\"translate(50 62) scale(0.8)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#17191c\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g><path d=\"M36 46 32 32 40 37 43 24 50 34 58 23 60 36 69 31 64 46Z\" fill=\"#ef7d1a\"/></svg>"
+ },
+ {
+  "code": "3.34",
+  "title": "Остановка у пожарного гидранта запрещена",
+  "note": "Не останавливайся ближе 3,5 м. Новый знак, действует с 2026 года.",
+  "group": "prohibition",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.34\"><rect x=\"17\" y=\"2\" width=\"66\" height=\"96\" rx=\"6\" fill=\"#8f1a14\"/><rect x=\"20\" y=\"5\" width=\"60\" height=\"64\" rx=\"3\" fill=\"#fff\"/><path d=\"M42 24Q42 15 50 15T58 24H62V28H60V32H65V38H60V44H63V48H37V44H40V38H35V32H40V28H38V24Z\" fill=\"#8f1a14\"/><text x=\"50\" y=\"64\" font-size=\"14\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#8f1a14\" font-family=\"inherit\">3,5 м</text><text x=\"50\" y=\"93\" font-size=\"26\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"inherit\">P</text><path d=\"M34 94 66 74\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
   "code": "4.1.1",
   "title": "Движение прямо",
   "note": "Только прямо.",
@@ -319,7 +592,14 @@
   "title": "Движение направо",
   "note": "Только направо.",
   "group": "mandatory",
-  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 4.1.2\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#1f5fb4\"/><path d=\"M22 50H64\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(70 50) rotate(90)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/></svg>"
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 4.1.2\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#1f5fb4\"/><path d=\"M38 78V46H58\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(64 46) rotate(90) scale(1)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/></svg>"
+ },
+ {
+  "code": "4.1.3",
+  "title": "Движение налево",
+  "note": "Только налево. Разворот тоже разрешён.",
+  "group": "mandatory",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 4.1.3\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#1f5fb4\"/><path d=\"M62 78V46H42\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(36 46) rotate(-90) scale(1)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/></svg>"
  },
  {
   "code": "4.1.4",
@@ -329,11 +609,25 @@
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 4.1.4\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#1f5fb4\"/><path d=\"M42 80V34\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(42 30) rotate(0)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><path d=\"M42 60H64\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(70 60) rotate(90)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/></svg>"
  },
  {
+  "code": "4.1.6",
+  "title": "Движение направо или налево",
+  "note": "Прямо нельзя. Раз разрешено налево, можно и развернуться.",
+  "group": "mandatory",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 4.1.6\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#1f5fb4\"/><path d=\"M50 80V58Q50 44 36 44H32M50 58Q50 44 64 44H68\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(27 44) rotate(-90) scale(0.95)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><path transform=\"translate(73 44) rotate(90) scale(0.95)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/></svg>"
+ },
+ {
   "code": "4.2.1",
   "title": "Объезд препятствия справа",
   "note": "Объезжай с той стороны, куда смотрит стрелка.",
   "group": "mandatory",
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 4.2.1\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#1f5fb4\"/><path d=\"M28 28 64 64\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(67 67) rotate(135)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/></svg>"
+ },
+ {
+  "code": "4.2.3",
+  "title": "Объезд препятствия с любой стороны",
+  "note": "Объезжай справа или слева, как удобнее.",
+  "group": "mandatory",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 4.2.3\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#1f5fb4\"/><path d=\"M46 32 32 58\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(28 64) rotate(208) scale(0.95)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><path d=\"M54 32 68 58\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(72 64) rotate(152) scale(0.95)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/></svg>"
  },
  {
   "code": "4.3",
@@ -364,11 +658,46 @@
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 4.6\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#1f5fb4\"/><text x=\"50\" y=\"65\" font-size=\"42\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"inherit\">50</text></svg>"
  },
  {
+  "code": "4.7",
+  "title": "Конец зоны минимальной скорости",
+  "note": "Дальше можно ехать и медленнее.",
+  "group": "mandatory",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 4.7\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#1f5fb4\"/><text x=\"50\" y=\"65\" font-size=\"42\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"inherit\">50</text><path d=\"M20 80 80 20\" stroke=\"#d5232b\" stroke-width=\"8\"/></svg>"
+ },
+ {
+  "code": "4.8",
+  "title": "Цепи противоскольжения обязательны",
+  "note": "Цепи нужны минимум на двух ведущих колёсах.",
+  "group": "mandatory",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 4.8\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#1f5fb4\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"><ellipse cx=\"50\" cy=\"50\" rx=\"24\" ry=\"30\"/><ellipse cx=\"50\" cy=\"50\" rx=\"11\" ry=\"15\"/><path d=\"M50 20V35M50 80V65M26 50H39M74 50H61M33 29 42 40M67 29 58 40M33 71 42 60M67 71 58 60\"/></g></svg>"
+ },
+ {
   "code": "5.1",
   "title": "Автомагистраль",
   "note": "Лёгковой машине до 110 км/ч. Нельзя останавливаться, разворачиваться и сдавать назад.",
   "group": "regime",
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.1\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#14894a\"/><path d=\"M44 14 28 88H38L48 14ZM56 14 72 88H62L52 14Z\" fill=\"#fff\"/><path d=\"M26 36H74\" stroke=\"#fff\" stroke-width=\"6\"/></svg>"
+ },
+ {
+  "code": "5.2",
+  "title": "Конец автомагистрали",
+  "note": "Правила автомагистрали закончились.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.2\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#14894a\"/><path d=\"M44 14 28 88H38L48 14ZM56 14 72 88H62L52 14Z\" fill=\"#fff\"/><path d=\"M26 36H74\" stroke=\"#fff\" stroke-width=\"6\"/><path d=\"M20 92 80 8\" stroke=\"#d5232b\" stroke-width=\"7\"/></svg>"
+ },
+ {
+  "code": "5.3",
+  "title": "Дорога для автомобилей",
+  "note": "Только машины и мотоциклы.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.3\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><g transform=\"translate(50 50) scale(1.15)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#fff\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#1f5fb4\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#1f5fb4\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#1f5fb4\"/></g></svg>"
+ },
+ {
+  "code": "5.4",
+  "title": "Конец дороги для автомобилей",
+  "note": "Дальше обычная дорога.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.4\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><g transform=\"translate(50 50) scale(1.15)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#fff\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#1f5fb4\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#1f5fb4\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#1f5fb4\"/></g><path d=\"M20 92 80 8\" stroke=\"#d5232b\" stroke-width=\"7\"/></svg>"
  },
  {
   "code": "5.5",
@@ -378,11 +707,67 @@
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.5\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><path d=\"M50 86V40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(50 34) rotate(0)\" d=\"M0-22 24 8H-24Z\" fill=\"#fff\"/></svg>"
  },
  {
+  "code": "5.6",
+  "title": "Конец одностороннего движения",
+  "note": "Дальше появятся встречные машины.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.6\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><path d=\"M50 86V40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"16\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(50 34)\" d=\"M0-22 24 8H-24Z\" fill=\"#fff\"/><path d=\"M14 86 86 14\" stroke=\"#d5232b\" stroke-width=\"8\"/></svg>"
+ },
+ {
+  "code": "5.7.1",
+  "title": "Выезд на дорогу с односторонним движением",
+  "note": "Поворачивать можно только туда, куда показывает стрелка.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.7.1\"><rect x=\"1\" y=\"33\" width=\"98\" height=\"34\" rx=\"5\" fill=\"#fff\"/><rect x=\"4\" y=\"36\" width=\"92\" height=\"28\" rx=\"3\" fill=\"#1f5fb4\"/><path d=\"M12 50H76\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(82 50) rotate(90) scale(0.8)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/></svg>"
+ },
+ {
+  "code": "5.8",
+  "title": "Реверсивное движение",
+  "note": "Дальше есть полоса, направление которой меняется.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.8\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><path d=\"M50 34V66\" fill=\"none\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(50 28) rotate(0) scale(1)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><path transform=\"translate(50 72) rotate(180) scale(1)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/></svg>"
+ },
+ {
+  "code": "5.10",
+  "title": "Выезд на дорогу с реверсивным движением",
+  "note": "Поворачиваешь на неё: сначала займи крайнюю правую полосу.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.10\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><path d=\"M34 50H66\" fill=\"none\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(28 50) rotate(-90) scale(1)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><path transform=\"translate(72 50) rotate(90) scale(1)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/></svg>"
+ },
+ {
+  "code": "5.11",
+  "title": "Дорога с полосой автобусов навстречу",
+  "note": "Автобусы едут по своей полосе тебе навстречу.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.11\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><g transform=\"translate(28 32) scale(0.8)\"><rect x=\"-13\" y=\"-16\" width=\"26\" height=\"29\" rx=\"4\" fill=\"#fff\"/><rect x=\"-9\" y=\"-11\" width=\"18\" height=\"11\" rx=\"0\" fill=\"#1f5fb4\"/><rect x=\"-11\" y=\"12\" width=\"6\" height=\"5\" rx=\"0\" fill=\"#fff\"/><rect x=\"5\" y=\"12\" width=\"6\" height=\"5\" rx=\"0\" fill=\"#fff\"/><circle cx=\"-8\" cy=\"7\" r=\"2.2\" fill=\"#1f5fb4\"/><circle cx=\"8\" cy=\"7\" r=\"2.2\" fill=\"#1f5fb4\"/></g><path d=\"M28 50V70\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(28 75) rotate(180) scale(0.75)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><path d=\"M50 14V86\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M72 84V34\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(72 28) rotate(0) scale(0.9)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/></svg>"
+ },
+ {
+  "code": "5.13.1",
+  "title": "Выезд на дорогу с полосой автобусов",
+  "note": "Поворачиваешь на дорогу, где автобусы едут навстречу остальным.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.13.1\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><path d=\"M50 31H24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(22 31) rotate(-90) scale(0.7)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><g transform=\"translate(70 30) scale(0.55)\"><rect x=\"-26\" y=\"-14\" width=\"52\" height=\"25\" rx=\"4\" fill=\"#fff\"/><path d=\"M-22-9H-11V0H-22ZM-8-9H3V0H-8ZM6-9H17V0H6Z\" fill=\"#1f5fb4\"/><circle cx=\"-14\" cy=\"12\" r=\"6\" fill=\"#fff\" stroke=\"#1f5fb4\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"12\" r=\"6\" fill=\"#fff\" stroke=\"#1f5fb4\" stroke-width=\"2\"/></g><path d=\"M14 50H86\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M16 70H72\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(78 70) rotate(90) scale(0.8)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/></svg>"
+ },
+ {
   "code": "5.14",
   "title": "Полоса для маршрутного транспорта",
   "note": "Полоса автобусов. Обычной машине ехать по ней нельзя.",
   "group": "regime",
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.14\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><path d=\"M50 52V30\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(50 26) rotate(0)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><g transform=\"translate(50 70) scale(0.8)\"><rect x=\"-26\" y=\"-14\" width=\"52\" height=\"25\" rx=\"4\" fill=\"#fff\"/><path d=\"M-22-9H-11V0H-22ZM-8-9H3V0H-8ZM6-9H17V0H6Z\" fill=\"#1f5fb4\"/><circle cx=\"-14\" cy=\"12\" r=\"6\" fill=\"#fff\" stroke=\"#1f5fb4\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"12\" r=\"6\" fill=\"#fff\" stroke=\"#1f5fb4\" stroke-width=\"2\"/></g></svg>"
+ },
+ {
+  "code": "5.15.1",
+  "title": "Направления движения по полосам",
+  "note": "Каждая стрелка для своей полосы. Налево разрешено: разворот тоже.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.15.1\"><rect x=\"1\" y=\"24\" width=\"98\" height=\"52\" rx=\"6\" fill=\"#fff\"/><rect x=\"4\" y=\"27\" width=\"92\" height=\"46\" rx=\"4\" fill=\"#1f5fb4\"/><path d=\"M18 70V52H14\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(12 52) rotate(-90) scale(0.55)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><path d=\"M34 30V70M66 30V70\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M50 70V44\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(50 40) rotate(0) scale(0.7)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><path d=\"M78 70V52H84\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(87 52) rotate(90) scale(0.55)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/></svg>"
+ },
+ {
+  "code": "5.15.7",
+  "title": "Полосы со своими правилами",
+  "note": "Показывает, сколько полос и что разрешено на каждой.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.15.7\"><rect x=\"1\" y=\"20\" width=\"98\" height=\"60\" rx=\"6\" fill=\"#fff\"/><rect x=\"4\" y=\"23\" width=\"92\" height=\"54\" rx=\"4\" fill=\"#1f5fb4\"/><path d=\"M20 74V38\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(20 34) rotate(0) scale(0.55)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><circle cx=\"20\" cy=\"56\" r=\"10\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"3\"/><text x=\"20\" y=\"60\" font-size=\"9\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">100</text><path d=\"M50 74V38\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(50 34) rotate(0) scale(0.55)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><circle cx=\"50\" cy=\"56\" r=\"10\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"3\"/><text x=\"50\" y=\"60\" font-size=\"9\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">80</text><path d=\"M80 74V38\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(80 34) rotate(0) scale(0.55)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><circle cx=\"80\" cy=\"56\" r=\"10\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"3\"/><text x=\"80\" y=\"60\" font-size=\"9\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">50</text></svg>"
  },
  {
   "code": "5.16",
@@ -427,11 +812,74 @@
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.23.1\"><rect x=\"1\" y=\"28\" width=\"98\" height=\"44\" rx=\"5\" fill=\"#fff\" stroke=\"#17191c\" stroke-width=\"3\"/><text x=\"50\" y=\"57\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">თბილისი</text></svg>"
  },
  {
+  "code": "5.23.2",
+  "title": "Застроенный участок дороги",
+  "note": "Посёлок или дачи без своего названия на знаке. Правила городские.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.23.2\"><rect x=\"1\" y=\"28\" width=\"98\" height=\"44\" rx=\"6\" fill=\"#17191c\"/><rect x=\"3.5\" y=\"30.5\" width=\"93\" height=\"39\" rx=\"4\" fill=\"#fff\"/><path d=\"M8 64V52L16 46 24 52H28V44H38V50L46 40 50 34 54 40 58 50H64V46H74L82 52H92V64Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
   "code": "5.24.1",
   "title": "Конец населённого пункта",
   "note": "Город закончился: вне автомагистрали до 90 км/ч.",
   "group": "regime",
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.24.1\"><rect x=\"1\" y=\"28\" width=\"98\" height=\"44\" rx=\"5\" fill=\"#fff\" stroke=\"#17191c\" stroke-width=\"3\"/><text x=\"50\" y=\"57\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">თბილისი</text><path d=\"M6 70 94 30\" stroke=\"#d5232b\" stroke-width=\"5\"/></svg>"
+ },
+ {
+  "code": "5.25",
+  "title": "Населённый пункт без городских правил",
+  "note": "Синяя табличка: дорога идёт мимо, городские ограничения не действуют.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.25\"><rect x=\"1\" y=\"28\" width=\"98\" height=\"44\" rx=\"6\" fill=\"#fff\"/><rect x=\"3.5\" y=\"30.5\" width=\"93\" height=\"39\" rx=\"4\" fill=\"#1f5fb4\"/><text x=\"50\" y=\"57\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"inherit\">გურჯაანი</text></svg>"
+ },
+ {
+  "code": "5.26",
+  "title": "Конец населённого пункта на синей табличке",
+  "note": "Закончился посёлок, в котором городские правила и не действовали.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.26\"><rect x=\"1\" y=\"28\" width=\"98\" height=\"44\" rx=\"6\" fill=\"#fff\"/><rect x=\"3.5\" y=\"30.5\" width=\"93\" height=\"39\" rx=\"4\" fill=\"#1f5fb4\"/><text x=\"50\" y=\"57\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"inherit\">გურჯაანი</text><path d=\"M6 70 94 30\" stroke=\"#d5232b\" stroke-width=\"5\"/></svg>"
+ },
+ {
+  "code": "5.27",
+  "title": "Зона, где стоянка ограничена",
+  "note": "Запрет действует на всей территории, а не до перекрёстка.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.27\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#17191c\"/><rect x=\"17\" y=\"4\" width=\"66\" height=\"92\" rx=\"6\" fill=\"#fff\"/><text x=\"50\" y=\"24\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">ZONE</text><circle cx=\"50\" cy=\"54\" r=\"21\" fill=\"#1f5fb4\" stroke=\"#d5232b\" stroke-width=\"5\"/><path d=\"M36 40 64 68\" fill=\"none\" stroke=\"#d5232b\" stroke-width=\"5\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><text x=\"50\" y=\"90\" font-size=\"10\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">7:00–9:00</text></svg>"
+ },
+ {
+  "code": "5.29",
+  "title": "Зона регулируемой стоянки",
+  "note": "Стоять можно по правилам, указанным на знаке. Часто платно.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.29\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#17191c\"/><rect x=\"17\" y=\"4\" width=\"66\" height=\"92\" rx=\"6\" fill=\"#fff\"/><text x=\"50\" y=\"24\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">ZONE</text><rect x=\"33\" y=\"32\" width=\"34\" height=\"34\" rx=\"4\" fill=\"#1f5fb4\"/><text x=\"50\" y=\"60\" font-size=\"30\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"inherit\">P</text><rect x=\"30\" y=\"72\" width=\"40\" height=\"18\" rx=\"3\" fill=\"#17191c\"/><rect x=\"32\" y=\"74\" width=\"36\" height=\"14\" rx=\"2\" fill=\"#fff\"/><text x=\"50\" y=\"85\" font-size=\"10\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">8–20</text></svg>"
+ },
+ {
+  "code": "5.31",
+  "title": "Зона с ограничением скорости",
+  "note": "Предел действует на всей территории, пока не увидишь конец зоны.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.31\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#17191c\"/><rect x=\"17\" y=\"4\" width=\"66\" height=\"92\" rx=\"6\" fill=\"#fff\"/><text x=\"50\" y=\"24\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">ZONE</text><circle cx=\"50\" cy=\"58\" r=\"22\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"6\"/><text x=\"50\" y=\"66\" font-size=\"22\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">30</text></svg>"
+ },
+ {
+  "code": "5.33",
+  "title": "Пешеходная зона",
+  "note": "Здесь ходят только пешеходы.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.33\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#17191c\"/><rect x=\"17\" y=\"4\" width=\"66\" height=\"92\" rx=\"6\" fill=\"#fff\"/><text x=\"50\" y=\"24\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">ZONE</text><circle cx=\"50\" cy=\"58\" r=\"25\" fill=\"#1f5fb4\"/><g transform=\"translate(50 59) scale(0.62)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#fff\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>"
+ },
+ {
+  "code": "5.36",
+  "title": "Место слияния",
+  "note": "Здесь на автомагистраль вливается другая дорога.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.36\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#d5232b\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#fff\"/><path d=\"M50 62V34M50 56 32 84M50 56 68 84\" fill=\"none\" stroke=\"#d5232b\" stroke-width=\"11\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M50 14 40 38H60Z\" fill=\"#d5232b\"/></svg>"
+ },
+ {
+  "code": "5.37",
+  "title": "Тоннель",
+  "note": "С этого места действуют правила тоннеля: включи фары, не разворачивайся и не сдавай назад.",
+  "group": "regime",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.37\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"26\" y=\"22\" width=\"48\" height=\"48\" rx=\"2\" fill=\"#fff\"/><path d=\"M30 66V48Q30 28 50 28T70 48V66H60V48Q60 38 50 38T40 48V66Z\" fill=\"#17191c\"/><path d=\"M50 44V48M50 54V60\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
  },
  {
   "code": "6.1",
@@ -448,6 +896,111 @@
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 6.2\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"26\" y=\"20\" width=\"48\" height=\"50\" fill=\"#fff\"/><path d=\"M34 64V28H54V64ZM57 40 64 46V60\" stroke=\"#17191c\" stroke-width=\"4\" fill=\"#17191c\"/><rect x=\"38\" y=\"32\" width=\"12\" height=\"10\" fill=\"#fff\"/><text x=\"50\" y=\"88\" font-size=\"15\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"inherit\">800 м</text></svg>"
  },
  {
+  "code": "6.3",
+  "title": "Техобслуживание автомобилей",
+  "note": "Ремонт и осмотр машины.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 6.3\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"52\" rx=\"2\" fill=\"#fff\"/><path d=\"M42 24H58L62 30V34H54V64H46V34H38V28Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "6.4",
+  "title": "Мойка автомобилей",
+  "note": "Машина под душем.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 6.4\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"52\" rx=\"2\" fill=\"#fff\"/><g transform=\"translate(50 54) scale(0.72)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#17191c\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g><path d=\"M42 24H58L62 32M38 32H62M42 35 40 39M50 35V39M58 35 60 39\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "code": "6.5",
+  "title": "Телефон",
+  "note": "Можно позвонить.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 6.5\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"52\" rx=\"2\" fill=\"#fff\"/><path d=\"M39 28Q34 46 56 62\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M35 24 47 25 46 37 37 38ZM50 58 58 50 66 58 58 67Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "6.6",
+  "title": "Пункт питания",
+  "note": "Вилка и нож: кафе или столовая.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 6.6\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"52\" rx=\"2\" fill=\"#fff\"/><path d=\"M41 24V36M36 24V34Q36 38 41 38T46 34V24M41 38V64\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M56 24Q64 28 62 46H59V64H55V24Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "6.7",
+  "title": "Питьевая вода",
+  "note": "Кран: воду можно пить.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 6.7\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"52\" rx=\"2\" fill=\"#fff\"/><path d=\"M34 36H50V32H46V28H60V32H56V36H60Q66 36 66 44V50H58V45H34Z\" fill=\"#17191c\"/><path d=\"M62 54V64\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "code": "6.8",
+  "title": "Гостиница или мотель",
+  "note": "Кровать: можно переночевать.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 6.8\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"52\" rx=\"2\" fill=\"#fff\"/><path d=\"M29 30V60M29 52H71V60\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"5\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M40 42H64Q71 42 71 52H40Z\" fill=\"#17191c\"/><circle cx=\"35\" cy=\"45\" r=\"4\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "6.9",
+  "title": "Кемпинг",
+  "note": "Палатка: можно встать на ночёвку.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 6.9\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"52\" rx=\"2\" fill=\"#fff\"/><path d=\"M50 28 31 62H69ZM46 24 50 30 54 24\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 44 41 62H59Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "6.10",
+  "title": "Место отдыха",
+  "note": "Ёлка и скамейка: здесь можно остановиться надолго.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 6.10\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"52\" rx=\"2\" fill=\"#fff\"/><path d=\"M58 22 68 38H63L71 50H60V62H56V50H45L53 38H48Z\" fill=\"#17191c\"/><path d=\"M29 54H45M32 54V62M42 54V62\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3.4\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "code": "6.11",
+  "title": "Пост патрульной полиции",
+  "note": "Буквы სპ означают патрульную полицию.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 6.11\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"52\" rx=\"2\" fill=\"#fff\"/><text x=\"50\" y=\"54\" font-size=\"28\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">სპ</text></svg>"
+ },
+ {
+  "code": "6.13",
+  "title": "Пункт контроля международных перевозок",
+  "note": "Здесь проверяют грузовики и автобусы, которые едут через границу.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 6.13\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"52\" rx=\"2\" fill=\"#fff\"/><g transform=\"translate(50 33) scale(0.6)\"><rect x=\"-10\" y=\"-17\" width=\"38\" height=\"24\" rx=\"0\" fill=\"#17191c\"/><path d=\"M-28 7V-4L-23-12H-13V7Z\" fill=\"#17191c\"/><path d=\"M-24-4-21-9H-16V-4Z\" fill=\"#fff\"/><circle cx=\"-19\" cy=\"9\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"17\" cy=\"9\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/></g><g transform=\"translate(50 56) scale(0.6)\"><rect x=\"-26\" y=\"-14\" width=\"52\" height=\"25\" rx=\"4\" fill=\"#17191c\"/><path d=\"M-22-9H-11V0H-22ZM-8-9H3V0H-8ZM6-9H17V0H6Z\" fill=\"#fff\"/><circle cx=\"-14\" cy=\"12\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"12\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/></g></svg>"
+ },
+ {
+  "code": "6.14",
+  "title": "Радио о дорогах",
+  "note": "На этой волне рассказывают о ситуации на дорогах.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 6.14\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"52\" rx=\"2\" fill=\"#fff\"/><text x=\"50\" y=\"49\" font-size=\"14\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">რადიო</text><text x=\"50\" y=\"87\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"inherit\">68.0</text></svg>"
+ },
+ {
+  "code": "6.15",
+  "title": "Радиосвязь со службами спасения",
+  "note": "По этому каналу можно вызвать помощь.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 6.15\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"52\" rx=\"2\" fill=\"#fff\"/><text x=\"50\" y=\"40\" font-size=\"11\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">კავშირი</text><text x=\"50\" y=\"58\" font-size=\"14\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">27 მჰც</text><text x=\"50\" y=\"87\" font-size=\"11\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"inherit\">9 არხი</text></svg>"
+ },
+ {
+  "code": "6.16",
+  "title": "Бассейн или пляж",
+  "note": "Можно искупаться.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 6.16\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"18\" width=\"52\" height=\"52\" rx=\"2\" fill=\"#fff\"/><circle cx=\"50\" cy=\"30\" r=\"6\" fill=\"#17191c\"/><path d=\"M38 52Q38 38 50 38T62 52Z\" fill=\"#17191c\"/><path d=\"M29 54Q34 49 39 54T50 54 61 54 71 54M29 62Q34 57 39 62T50 62 61 62 71 62\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "code": "7.1",
+  "title": "Ограничения скорости в Грузии",
+  "note": "Напоминание на границе: пределы в городе, вне города и на автомагистрали.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 7.1\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><text x=\"50\" y=\"17\" font-size=\"9\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"inherit\">GEORGIA</text><rect x=\"22\" y=\"21\" width=\"56\" height=\"23\" rx=\"2\" fill=\"#fff\"/><circle cx=\"34\" cy=\"32.5\" r=\"8.5\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"2.6\"/><text x=\"34\" y=\"35.5\" font-size=\"8\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">60</text><rect x=\"22\" y=\"46\" width=\"56\" height=\"23\" rx=\"2\" fill=\"#fff\"/><circle cx=\"34\" cy=\"57.5\" r=\"8.5\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"2.6\"/><text x=\"34\" y=\"60.5\" font-size=\"8\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">90</text><rect x=\"22\" y=\"71\" width=\"56\" height=\"23\" rx=\"2\" fill=\"#fff\"/><circle cx=\"34\" cy=\"82.5\" r=\"8.5\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"2.6\"/><text x=\"34\" y=\"85.5\" font-size=\"8\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">110</text><path d=\"M48 40V35L54 31 60 35V32L66 27 72 35V40Z\" fill=\"#17191c\"/><path d=\"M48 65V60L54 56 60 60V57L66 52 72 60V65Z\" fill=\"#17191c\"/><path d=\"M48 65 74 49\" fill=\"none\" stroke=\"#d5232b\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"48\" y=\"74\" width=\"24\" height=\"17\" rx=\"0\" fill=\"#14894a\"/><path d=\"M56 90 58 75M64 90 62 75M50 80H70\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "code": "7.2",
+  "title": "Рекомендуемая скорость",
+  "note": "Синий квадрат советует, а синий круг приказывает.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 7.2\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><text x=\"50\" y=\"65\" font-size=\"42\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"inherit\">50</text></svg>"
+ },
+ {
   "code": "7.3.1",
   "title": "Место для разворота",
   "note": "Здесь разрешён разворот. Поворачивать налево нельзя.",
@@ -462,10 +1015,192 @@
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 7.4\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><text x=\"50\" y=\"76\" font-size=\"70\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"inherit\">P</text></svg>"
  },
  {
+  "code": "7.5",
+  "title": "Полоса аварийной остановки",
+  "note": "Отказали тормоза на спуске: сворачивай на неё, гравий остановит машину.",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 7.5\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><path d=\"M60 86V56\" fill=\"none\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M60 60 28 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><rect x=\"52\" y=\"14\" width=\"17\" height=\"42\" rx=\"0\" fill=\"#fff\"/><rect x=\"52.0\" y=\"14\" width=\"5.67\" height=\"6\" rx=\"0\" fill=\"#d5232b\"/><rect x=\"63.34\" y=\"14\" width=\"5.67\" height=\"6\" rx=\"0\" fill=\"#d5232b\"/><rect x=\"57.67\" y=\"20\" width=\"5.67\" height=\"6\" rx=\"0\" fill=\"#d5232b\"/><rect x=\"52.0\" y=\"26\" width=\"5.67\" height=\"6\" rx=\"0\" fill=\"#d5232b\"/><rect x=\"63.34\" y=\"26\" width=\"5.67\" height=\"6\" rx=\"0\" fill=\"#d5232b\"/><rect x=\"57.67\" y=\"32\" width=\"5.67\" height=\"6\" rx=\"0\" fill=\"#d5232b\"/><rect x=\"52.0\" y=\"38\" width=\"5.67\" height=\"6\" rx=\"0\" fill=\"#d5232b\"/><rect x=\"63.34\" y=\"38\" width=\"5.67\" height=\"6\" rx=\"0\" fill=\"#d5232b\"/><rect x=\"57.67\" y=\"44\" width=\"5.67\" height=\"6\" rx=\"0\" fill=\"#d5232b\"/><rect x=\"52.0\" y=\"50\" width=\"5.67\" height=\"6\" rx=\"0\" fill=\"#d5232b\"/><rect x=\"63.34\" y=\"50\" width=\"5.67\" height=\"6\" rx=\"0\" fill=\"#d5232b\"/></svg>"
+ },
+ {
   "code": "7.8.1",
   "title": "Тупик",
   "note": "Сквозного проезда нет.",
   "group": "service",
   "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 7.8.1\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><path d=\"M50 86V34\" stroke=\"#fff\" stroke-width=\"13\"/><rect x=\"26\" y=\"20\" width=\"48\" height=\"16\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"3\"/></svg>"
+ },
+ {
+  "code": "7.16",
+  "title": "Стоп-линия",
+  "note": "Показывает, где остановиться. Слово на знаке: «стой».",
+  "group": "service",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 7.16\"><rect x=\"1\" y=\"30\" width=\"98\" height=\"40\" rx=\"6\" fill=\"#17191c\"/><rect x=\"3.5\" y=\"32.5\" width=\"93\" height=\"35\" rx=\"4\" fill=\"#fff\"/><text x=\"50\" y=\"58\" font-size=\"24\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">სდექ</text></svg>"
+ },
+ {
+  "code": "8.1.1",
+  "title": "Через сколько начнётся",
+  "note": "Просто метры: до места осталось столько.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.1.1\"><rect x=\"1\" y=\"30\" width=\"98\" height=\"40\" rx=\"6\" fill=\"#17191c\"/><rect x=\"3.5\" y=\"32.5\" width=\"93\" height=\"35\" rx=\"4\" fill=\"#fff\"/><text x=\"50\" y=\"59\" font-size=\"24\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">300 м</text></svg>"
+ },
+ {
+  "code": "8.1.3",
+  "title": "Объект в стороне",
+  "note": "Метры и стрелка вбок: столько ехать в сторону от дороги.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.1.3\"><rect x=\"1\" y=\"30\" width=\"98\" height=\"40\" rx=\"6\" fill=\"#17191c\"/><rect x=\"3.5\" y=\"32.5\" width=\"93\" height=\"35\" rx=\"4\" fill=\"#fff\"/><text x=\"34\" y=\"57\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">100 м</text><path d=\"M66 50H82\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"5\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(86 50) rotate(90) scale(0.6)\" d=\"M0-15 13 6H-13Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "8.2.1",
+  "title": "Сколько это тянется",
+  "note": "Метры между стрелками вверх: длина участка.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.2.1\"><rect x=\"1\" y=\"30\" width=\"98\" height=\"40\" rx=\"6\" fill=\"#17191c\"/><rect x=\"3.5\" y=\"32.5\" width=\"93\" height=\"35\" rx=\"4\" fill=\"#fff\"/><text x=\"50\" y=\"56\" font-size=\"17\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">100 м</text><path d=\"M13 64V46\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"5\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(13 42) rotate(0) scale(0.6)\" d=\"M0-15 13 6H-13Z\" fill=\"#17191c\"/><path d=\"M87 64V46\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"5\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(87 42) rotate(0) scale(0.6)\" d=\"M0-15 13 6H-13Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "8.2.2",
+  "title": "Зона запрета стоянки вперёд",
+  "note": "Стоит под знаком остановки или стоянки: запрет на столько метров вперёд.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.2.2\"><rect x=\"28\" y=\"2\" width=\"44\" height=\"96\" rx=\"5\" fill=\"#17191c\"/><rect x=\"30.5\" y=\"4.5\" width=\"39\" height=\"91\" rx=\"3\" fill=\"#fff\"/><path d=\"M50 44V24\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(50 20) rotate(0) scale(0.8)\" d=\"M0-15 13 6H-13Z\" fill=\"#17191c\"/><text x=\"50\" y=\"68\" font-size=\"22\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">10</text><text x=\"50\" y=\"86\" font-size=\"16\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">м</text></svg>"
+ },
+ {
+  "code": "8.2.3",
+  "title": "Конец зоны запрета стоянки",
+  "note": "Стрелка вниз: запрет остановки или стоянки здесь закончился.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.2.3\"><rect x=\"28\" y=\"2\" width=\"44\" height=\"96\" rx=\"5\" fill=\"#17191c\"/><rect x=\"30.5\" y=\"4.5\" width=\"39\" height=\"91\" rx=\"3\" fill=\"#fff\"/><path d=\"M50 14V74\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"9\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(50 80) rotate(180) scale(1)\" d=\"M0-15 13 6H-13Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "8.2.4",
+  "title": "Ты внутри зоны запрета",
+  "note": "Стрелка вверх и вниз: запрет остановки или стоянки всё ещё действует.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.2.4\"><rect x=\"28\" y=\"2\" width=\"44\" height=\"96\" rx=\"5\" fill=\"#17191c\"/><rect x=\"30.5\" y=\"4.5\" width=\"39\" height=\"91\" rx=\"3\" fill=\"#fff\"/><path d=\"M50 24V76\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"8\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(50 20) rotate(0) scale(0.9)\" d=\"M0-15 13 6H-13Z\" fill=\"#17191c\"/><path transform=\"translate(50 80) rotate(180) scale(0.9)\" d=\"M0-15 13 6H-13Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "8.2.5",
+  "title": "Запрет вдоль здания или площади",
+  "note": "Стрелка вбок с метрами под знаком стоянки: запрет вдоль этой стороны.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.2.5\"><rect x=\"1\" y=\"30\" width=\"98\" height=\"40\" rx=\"6\" fill=\"#17191c\"/><rect x=\"3.5\" y=\"32.5\" width=\"93\" height=\"35\" rx=\"4\" fill=\"#fff\"/><text x=\"32\" y=\"57\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">30 м</text><path d=\"M60 50H80\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(84 50) rotate(90) scale(0.7)\" d=\"M0-15 13 6H-13Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "8.3.1",
+  "title": "Направление действия",
+  "note": "Знак действует в сторону стрелки.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.3.1\"><rect x=\"1\" y=\"30\" width=\"98\" height=\"40\" rx=\"6\" fill=\"#17191c\"/><rect x=\"3.5\" y=\"32.5\" width=\"93\" height=\"35\" rx=\"4\" fill=\"#fff\"/><path d=\"M12 50H76\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"7\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path transform=\"translate(82 50) rotate(90) scale(0.9)\" d=\"M0-15 13 6H-13Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "8.4.3",
+  "title": "Вид транспорта",
+  "note": "Знак действует только на то, что нарисовано. Здесь легковые.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.4.3\"><rect x=\"1\" y=\"30\" width=\"98\" height=\"40\" rx=\"6\" fill=\"#17191c\"/><rect x=\"3.5\" y=\"32.5\" width=\"93\" height=\"35\" rx=\"4\" fill=\"#fff\"/><g transform=\"translate(50 48) scale(0.95)\"><path d=\"M-28 8V0L-14-4-6-15H12L20-4 28-1V8Z\" fill=\"#17191c\"/><path d=\"M-9-4-3-11H3V-4ZM6-4V-11H11L16-4Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"9\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"17\" cy=\"9\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/></g></svg>"
+ },
+ {
+  "code": "8.5.1",
+  "title": "Выходные и праздники",
+  "note": "Красная звёздочка: суббота, воскресенье и праздники.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.5.1\"><rect x=\"1\" y=\"30\" width=\"98\" height=\"40\" rx=\"6\" fill=\"#17191c\"/><rect x=\"3.5\" y=\"32.5\" width=\"93\" height=\"35\" rx=\"4\" fill=\"#fff\"/><path d=\"M50 36V64M38 43 62 57M62 43 38 57\" fill=\"none\" stroke=\"#d5232b\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "code": "8.5.2",
+  "title": "Рабочие дни",
+  "note": "Два молотка: будни.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.5.2\"><rect x=\"1\" y=\"30\" width=\"98\" height=\"40\" rx=\"6\" fill=\"#17191c\"/><rect x=\"3.5\" y=\"32.5\" width=\"93\" height=\"35\" rx=\"4\" fill=\"#fff\"/><path d=\"M40 62 60 40M60 62 40 40\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M54 36 64 46M46 36 36 46\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"7\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "code": "8.14",
+  "title": "Полоса движения",
+  "note": "Стрелка вниз над полосой: знак только для неё.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.14\"><rect x=\"1\" y=\"30\" width=\"98\" height=\"40\" rx=\"6\" fill=\"#17191c\"/><rect x=\"3.5\" y=\"32.5\" width=\"93\" height=\"35\" rx=\"4\" fill=\"#fff\"/><path d=\"M42 34H58V44L78 40 50 67 22 40 42 44Z\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "8.16",
+  "title": "Влажное покрытие",
+  "note": "Туча с дождём: знак действует, когда дорога мокрая.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.16\"><rect x=\"1\" y=\"30\" width=\"98\" height=\"40\" rx=\"6\" fill=\"#17191c\"/><rect x=\"3.5\" y=\"32.5\" width=\"93\" height=\"35\" rx=\"4\" fill=\"#fff\"/><path d=\"M34 52Q26 50 30 43 34 38 40 41 44 33 52 36 60 34 62 42 71 41 70 48 68 52 62 52Z\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M38 58 36 63M47 58 45 63M56 58 54 63M65 58 63 63\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "code": "8.17",
+  "title": "Для людей с инвалидностью",
+  "note": "Место только для машин с таким же знаком.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.17\"><rect x=\"1\" y=\"30\" width=\"98\" height=\"40\" rx=\"6\" fill=\"#17191c\"/><rect x=\"3.5\" y=\"32.5\" width=\"93\" height=\"35\" rx=\"4\" fill=\"#fff\"/><circle cx=\"47\" cy=\"38\" r=\"3.4\" fill=\"#17191c\"/><path d=\"M47 43V52H57L61 61\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M43 48Q36 55 42 61T56 60\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ {
+  "code": "8.18",
+  "title": "Кроме людей с инвалидностью",
+  "note": "На машины с таким знаком требование не действует.",
+  "group": "plate",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 8.18\"><rect x=\"1\" y=\"30\" width=\"98\" height=\"40\" rx=\"6\" fill=\"#17191c\"/><rect x=\"3.5\" y=\"32.5\" width=\"93\" height=\"35\" rx=\"4\" fill=\"#fff\"/><circle cx=\"47\" cy=\"38\" r=\"3.4\" fill=\"#17191c\"/><path d=\"M47 43V52H57L61 61\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M43 48Q36 55 42 61T56 60\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M28 66 72 34\" stroke=\"#d5232b\" stroke-width=\"5\"/></svg>"
+ },
+ {
+  "code": "19.з",
+  "title": "Учебная машина",
+  "note": "Грузинская буква ს. Такой знак будет спереди и сзади на твоих уроках.",
+  "group": "vehicle",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 19.з\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"50\" y=\"74\" font-size=\"38\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">ს</text></svg>"
+ },
+ {
+  "code": "19.б",
+  "title": "Шипованные шины",
+  "note": "Грузинская буква კ. Крепят только сзади.",
+  "group": "vehicle",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 19.б\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"50\" y=\"74\" font-size=\"38\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">კ</text></svg>"
+ },
+ {
+  "code": "19.е",
+  "title": "Перевозка детей",
+  "note": "Жёлтый квадрат спереди и сзади автобуса с группой детей.",
+  "group": "vehicle",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 19.е\"><rect x=\"6\" y=\"6\" width=\"88\" height=\"88\" rx=\"4\" fill=\"#d5232b\"/><rect x=\"15\" y=\"15\" width=\"70\" height=\"70\" rx=\"0\" fill=\"#f5d90a\"/><g transform=\"translate(40 54) scale(0.95)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#17191c\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(66 58) scale(0.8)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#17191c\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>"
+ },
+ {
+  "code": "19.в",
+  "title": "Опасный груз",
+  "note": "Оранжевый прямоугольник спереди и сзади.",
+  "group": "vehicle",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 19.в\"><rect x=\"4\" y=\"26\" width=\"92\" height=\"48\" rx=\"2\" fill=\"#17191c\"/><rect x=\"8\" y=\"30\" width=\"38\" height=\"40\" rx=\"0\" fill=\"#fff\"/><rect x=\"49\" y=\"30\" width=\"43\" height=\"18.5\" rx=\"0\" fill=\"#ef7d1a\"/><rect x=\"49\" y=\"51.5\" width=\"43\" height=\"18.5\" rx=\"0\" fill=\"#ef7d1a\"/></svg>"
+ },
+ {
+  "code": "19.ж",
+  "title": "Водитель плохо слышит",
+  "note": "Жёлтый круг с тремя точками, спереди и сзади. Гудок может не помочь.",
+  "group": "vehicle",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 19.ж\"><circle cx=\"50\" cy=\"50\" r=\"47\" fill=\"#17191c\"/><circle cx=\"50\" cy=\"50\" r=\"43.5\" fill=\"#f5d90a\"/><circle cx=\"33\" cy=\"38\" r=\"12\" fill=\"#17191c\"/><circle cx=\"67\" cy=\"38\" r=\"12\" fill=\"#17191c\"/><circle cx=\"50\" cy=\"68\" r=\"12\" fill=\"#17191c\"/></svg>"
+ },
+ {
+  "code": "19.г",
+  "title": "Груз торчит за габариты",
+  "note": "Красно-белые полосы: груз выступает.",
+  "group": "vehicle",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 19.г\"><rect x=\"6\" y=\"6\" width=\"88\" height=\"88\" rx=\"3\" fill=\"#fff\" stroke=\"#17191c\" stroke-width=\"2\"/><path d=\"M8 30 30 8H46L8 46Z\" fill=\"#d5232b\"/><path d=\"M8 62 62 8H78L8 78Z\" fill=\"#d5232b\"/><path d=\"M92 22V38L38 92H22Z\" fill=\"#d5232b\"/><path d=\"M92 54V70L70 92H54Z\" fill=\"#d5232b\"/></svg>"
+ },
+ {
+  "code": "19.и",
+  "title": "Ограничение скорости машины",
+  "note": "Эта машина не может или не должна ехать быстрее. Знак сзади слева.",
+  "group": "vehicle",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 19.и\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><text x=\"50\" y=\"64\" font-size=\"40\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">70</text></svg>"
+ },
+ {
+  "code": "19.2б",
+  "title": "За рулём врач",
+  "note": "Ставят по желанию.",
+  "group": "vehicle",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 19.2б\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"5\" fill=\"#1f5fb4\"/><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"#fff\"/><path d=\"M43 24H57V43H76V57H57V76H43V57H24V43H43Z\" fill=\"#d5232b\"/></svg>"
+ },
+ {
+  "code": "19.2а",
+  "title": "Водитель или пассажир с инвалидностью",
+  "note": "Ставят по желанию. Даёт право на особые места и исключения из знаков.",
+  "group": "vehicle",
+  "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 19.2а\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"5\" fill=\"#17191c\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"3\" fill=\"#f5d90a\"/><circle cx=\"46\" cy=\"25\" r=\"7\" fill=\"#17191c\"/><path d=\"M46 36V56H64L72 76\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M37 46Q22 60 34 74T62 70\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
  }
 ]

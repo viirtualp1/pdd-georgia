@@ -75,9 +75,9 @@ useHead({ title: 'Результат экзамена' });
           :selected="selected"
           is-revealed
         />
-        <TopicRules
-          v-if="question.topicId"
-          :topic-id="question.topicId"
+        <TicketRule
+          v-if="question.rule"
+          :rule="question.rule"
         />
       </div>
     </section>
