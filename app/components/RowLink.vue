@@ -24,7 +24,7 @@ const progressScale = computed(() => ({ transform: `scaleX(${props.progress ?? 0
       <span class="flex-1 text-lg leading-snug font-medium">{{ props.label }}</span>
       <span
         v-if="props.value"
-        class="text-muted tabular-nums"
+        class="whitespace-nowrap text-muted tabular-nums"
       >{{ props.value }}</span>
     </ULink>
     <span class="absolute inset-x-0 bottom-0 h-px bg-accented">

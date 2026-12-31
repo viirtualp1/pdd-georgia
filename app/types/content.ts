@@ -16,6 +16,7 @@ export interface Fact {
 export interface LessonCard {
   title: string;
   text: string;
+  items?: string[];
   figures: Figure[];
   facts: Fact[];
 }

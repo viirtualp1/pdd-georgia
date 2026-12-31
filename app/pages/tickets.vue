@@ -17,7 +17,7 @@ const results = computed(() => {
 const topicRows = computed(() => topics.map(topic => {
   const { solved, total } = progressStore.topicProgress(topic.id);
 
-  return { topic, value: solved ? `${solved}/${total}` : `${total}`, progress: solved / total };
+  return { topic, value: `${solved} из ${total}`, progress: solved / total };
 }));
 
 useHead({ title: 'Билеты' });

@@ -12,7 +12,8 @@ const emit = defineEmits<{
 
 const progressStore = useProgressStore();
 
-// A question answered wrong goes to the end of the queue and comes back in the same run.
+// A question answered wrong goes to the end of the queue and comes back in the same run
+// with its options in another order.
 const queue = ref([...props.questions]);
 const position = ref(0);
 const selected = ref<number | null>(null);
@@ -43,7 +44,7 @@ function choose (option: number) {
   }
 
   if (!isCorrect.value) {
-    queue.value.push(question.value);
+    queue.value.push(shuffleOptions(question.value));
   }
 }
 

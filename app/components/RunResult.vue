@@ -2,6 +2,7 @@
 const props = defineProps<{
   correct: number;
   total: number;
+  note?: string;
 }>();
 </script>
 
@@ -13,6 +14,12 @@ const props = defineProps<{
       </h1>
       <p class="text-xl text-muted">
         верно из {{ props.total }}
+      </p>
+      <p
+        v-if="props.note"
+        class="mt-6"
+      >
+        {{ props.note }}
       </p>
     </div>
     <div class="space-y-2.5">

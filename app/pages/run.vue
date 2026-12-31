@@ -3,7 +3,6 @@ import type { QuestionSetName } from '~/composables/useQuestionSet';
 import type { Question } from '~/types/content';
 
 const HOME: Record<QuestionSetName, string> = {
-  lesson: '/',
   topic: '/',
   mixed: '/tickets',
   new: '/tickets',
@@ -29,6 +28,15 @@ const setName = computed(() => {
   return name in HOME ? name as QuestionSetName : 'mixed';
 });
 const topicId = computed(() => String(route.query.topic ?? ''));
+const topicResult = computed(() => {
+  if (setName.value !== 'topic') {
+    return null;
+  }
+
+  const { solved, total } = progressStore.topicProgress(topicId.value);
+
+  return { note: `Решено в теме: ${solved} из ${total}`, isDone: solved === total };
+});
 const parentPath = computed(() => topicById.has(topicId.value) ? `/topics/${topicId.value}` : HOME[setName.value]);
 
 function start () {
@@ -39,10 +47,6 @@ function start () {
 
 function finish (count: number) {
   correct.value = count;
-
-  if (setName.value === 'lesson') {
-    progressStore.finishLesson(topicId.value);
-  }
 }
 
 function close () {
@@ -65,17 +69,18 @@ useHead({ title: 'Вопросы' });
     v-if="correct !== null"
     :correct="correct"
     :total="questions.length"
+    :note="topicResult?.note"
   >
     <UButton
-      v-if="setName === 'lesson'"
-      :to="`/run?set=topic&topic=${topicId}`"
+      v-if="topicResult?.isDone && progressStore.nextTopic"
+      :to="`/topics/${progressStore.nextTopic.id}`"
       replace
-      label="Билеты этой темы"
+      label="Следующая тема"
       block
     />
     <UButton
       v-else-if="setName !== 'ticket'"
-      label="Ещё"
+      :label="topicResult ? `Ещё ${TOPIC_SIZE}` : 'Ещё'"
       block
       @click="start"
     />

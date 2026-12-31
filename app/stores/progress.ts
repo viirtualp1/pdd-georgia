@@ -1,4 +1,3 @@
-import type { Topic } from '~/types/content';
 import type { Memory } from '~/utils/schedule';
 
 interface ExamAttempt {
@@ -8,18 +7,16 @@ interface ExamAttempt {
 
 interface Progress {
   answers: Record<string, Memory>;
-  /** Topic id to the time its lesson was finished. */
-  lessons: Record<string, number>;
   exams: ExamAttempt[];
   junctionRecord: number;
 }
 
 const MAX_EXAMS = 40;
 
-const createProgress = (): Progress => ({ answers: {}, lessons: {}, exams: [], junctionRecord: 0 });
+const createProgress = (): Progress => ({ answers: {}, exams: [], junctionRecord: 0 });
 
 export const useProgressStore = defineStore('progress', () => {
-  const { topics, tickets, ticketsByTopic, hasQuestion } = useContent();
+  const { topics, tickets, questionIdsByTopic, hasQuestion } = useContent();
   const now = useNow({ scheduler: tick => useIntervalFn(tick, 60_000) });
 
   const progress = useLocalStorage<Progress>('pdd-progress', createProgress, { mergeDefaults: true });
@@ -32,36 +29,32 @@ export const useProgressStore = defineStore('progress', () => {
     .sort(([, a], [, b]) => a.level - b.level)
     .map(([id]) => id)
     .filter(hasQuestion));
-  const nextTopic = computed(() => topics.find(topic => !isLessonDone(topic)));
+  const nextTopic = computed(() => topics.find(topic => {
+    const { solved, total } = topicProgress(topic.id);
+
+    return solved < total;
+  }));
   const newTickets = computed(() => tickets.filter(ticket => levelOf(ticketId(ticket.number)) === null));
   const failedTickets = computed(() => tickets.filter(ticket => levelOf(ticketId(ticket.number)) === 0));
-  const solvedCount = computed(() => countSolved(tickets.map(ticket => ticket.number)));
+  const solvedCount = computed(() => countSolved(tickets.map(ticket => ticketId(ticket.number))));
 
   /** Null until the question has been answered at least once. */
   function levelOf (id: string) {
     return progress.value.answers[id]?.level ?? null;
   }
 
-  function countSolved (numbers: number[]) {
-    return numbers.filter(number => (levelOf(ticketId(number)) ?? 0) > 0).length;
+  function countSolved (ids: string[]) {
+    return ids.filter(id => (levelOf(id) ?? 0) > 0).length;
   }
 
   function topicProgress (topicId: string) {
-    const numbers = (ticketsByTopic.get(topicId) ?? []).map(ticket => ticket.number);
+    const ids = questionIdsByTopic.get(topicId) ?? [];
 
-    return { solved: countSolved(numbers), total: numbers.length };
-  }
-
-  function isLessonDone (topic: Topic) {
-    return topic.id in progress.value.lessons;
+    return { solved: countSolved(ids), total: ids.length };
   }
 
   function answer (id: string, correct: boolean) {
     progress.value.answers[id] = remember(progress.value.answers[id], correct, today.value);
-  }
-
-  function finishLesson (topicId: string) {
-    progress.value.lessons[topicId] = Date.now();
   }
 
   function finishExam (correct: number) {
@@ -86,9 +79,7 @@ export const useProgressStore = defineStore('progress', () => {
     solvedCount,
     levelOf,
     topicProgress,
-    isLessonDone,
     answer,
-    finishLesson,
     finishExam,
     saveJunctionStreak,
     reset

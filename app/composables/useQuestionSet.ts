@@ -1,6 +1,6 @@
 import type { Question, Ticket } from '~/types/content';
 
-export type QuestionSetName = 'lesson' | 'topic' | 'mixed' | 'new' | 'failed' | 'review' | 'signs' | 'ticket';
+export type QuestionSetName = 'topic' | 'mixed' | 'new' | 'failed' | 'review' | 'signs' | 'ticket';
 
 interface QuestionSetQuery {
   set: QuestionSetName;
@@ -8,42 +8,45 @@ interface QuestionSetQuery {
   number: number;
 }
 
-const TOPIC_SIZE = 15;
+export const TOPIC_SIZE = 10;
 const MIXED_SIZE = 20;
 const REVIEW_SIZE = 15;
 const SIGNS_SIZE = 10;
 
 export function useQuestionSet () {
-  const { topicById, signs, tickets, ticketByNumber, ticketsByTopic, getQuestion } = useContent();
+  const { signs, tickets, ticketByNumber, questionIdsByTopic, getQuestion } = useContent();
   const progressStore = useProgressStore();
 
-  /** Mistakes first, then new questions, then the least known ones. */
-  function priority (id: string) {
-    const level = progressStore.levelOf(id);
-
-    if (level === 0) {
-      return 0;
-    }
-
-    return level === null ? 1 : level + 1;
+  function isNew (id: string) {
+    return progressStore.levelOf(id) === null;
   }
 
+  /** New questions first, so a set never repeats while there is something left to see. */
   function pickIds (ids: string[], size: number) {
-    return shuffle(ids).sort((a, b) => priority(a) - priority(b)).slice(0, size);
+    const known = shuffle(ids.filter(id => !isNew(id)))
+      .sort((a, b) => progressStore.levelOf(a)! - progressStore.levelOf(b)!);
+
+    return [...shuffle(ids.filter(isNew)), ...known].slice(0, size);
   }
 
-  function ticketIds (list: Ticket[] = []) {
+  /** The lesson questions open a topic: they are simpler than the tickets and explain the answer. */
+  function pickTopicIds (topicId: string) {
+    const ids = questionIdsByTopic.get(topicId) ?? [];
+    const lessonIds = ids.filter(id => isNew(id) && !isTicketId(id));
+
+    return [...shuffle(lessonIds), ...pickIds(ids.filter(id => !lessonIds.includes(id)), TOPIC_SIZE)].slice(0, TOPIC_SIZE);
+  }
+
+  function ticketIds (list: Ticket[]) {
     return list.map(ticket => ticketId(ticket.number));
   }
 
   function getIds ({ set, topicId, number }: QuestionSetQuery) {
     switch (set) {
-      case 'lesson':
-        return shuffle(topicById.get(topicId)?.questions ?? []).map(question => question.id);
       case 'topic':
-        return pickIds(ticketIds(ticketsByTopic.get(topicId)), TOPIC_SIZE);
+        return pickTopicIds(topicId);
       case 'mixed':
-        return pickIds(ticketIds(tickets), MIXED_SIZE);
+        return shuffle(ticketIds(tickets)).slice(0, MIXED_SIZE);
       case 'new':
         return pickIds(ticketIds(progressStore.newTickets), MIXED_SIZE);
       case 'failed':
@@ -58,7 +61,10 @@ export function useQuestionSet () {
   }
 
   function buildSet (query: QuestionSetQuery) {
-    return getIds(query).map(getQuestion).filter((question): question is Question => question !== null);
+    return getIds(query)
+      .map(getQuestion)
+      .filter((question): question is Question => question !== null)
+      .map(question => isNew(question.id) ? question : shuffleOptions(question));
   }
 
   return { buildSet };

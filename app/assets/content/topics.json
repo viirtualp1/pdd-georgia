@@ -22,16 +22,110 @@
     "facts": []
    },
    {
+    "title": "Слова, с которых всё начинается",
+    "text": "Билеты говорят языком закона. Вот что он имеет в виду.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Полоса движения</strong>: часть проезжей части шириной в один ряд машин. Линий на асфальте может и не быть.",
+     "<strong>Разделительная полоса</strong>: газон или ограждение между двумя проезжими частями. Ездить по ней нельзя.",
+     "<strong>Населённый пункт</strong>: город или село. Начало и конец показывают знаки.",
+     "<strong>Приоритет</strong>, он же преимущество: право ехать первым.",
+     "<strong>Манёвр</strong>: старт, поворот, перестроение, разворот."
+    ]
+   },
+   {
     "title": "Три слова, которые путают",
     "text": "<strong>Уступить дорогу</strong>: не начинать и не продолжать движение, если другой из-за тебя затормозит или свернёт. <strong>Перекрёсток</strong>: место, где дороги пересекаются. <strong>Прилегающая территория</strong>: двор, заправка, парковка. Выезжая оттуда, ты уступаешь всем.",
     "figures": [],
     "facts": []
    },
    {
+    "title": "Плохо видно: два разных случая",
+    "text": "Слова похожи, а смысл разный.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Недостаточная видимость</strong>: темно, туман, дождь, снег, тоннель. Дорогу видно меньше чем на <strong>300 м</strong>.",
+     "<strong>Ограниченная видимость</strong>: обзор что-то закрыло. Крутой поворот, конец подъёма, деревья, дом."
+    ]
+   },
+   {
     "title": "Прежде чем поехать",
     "text": "Проверь машину и пристегнись. Телефон только через наушники или громкую связь, обе руки свободны. Нельзя ехать с неисправными <strong>тормозами, рулём или сцепкой</strong>. И нельзя, если дворник со стороны водителя не работает в дождь, снег или туман.",
     "figures": [],
     "facts": []
+   },
+   {
+    "title": "Кому нельзя за руль",
+    "text": "После алкоголя, наркотиков и психотропных веществ ехать нельзя, <strong>даже если их назначил врач</strong>. С лекарствами, которые снижают реакцию и внимание, тоже нельзя. Передать руль человеку в таком состоянии или без прав нужной категории запрещено.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Как состояние меняет реакцию",
+    "text": "Алкоголь и усталость <strong>увеличивают время реакции</strong>: ты позже замечаешь и позже тормозишь. Настроение тоже влияет.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "Устал: остановись и отдохни или посади за руль другого водителя.",
+     "Рядом кто-то злится и подрезает: сохраняй спокойствие и следи за своей машиной."
+    ]
+   },
+   {
+    "title": "Что можно водить с категорией B",
+    "text": "Категория B разрешает и подкатегорию <strong>B1</strong>. Прицеп тяжелее 750 кг, а вместе с машиной больше 3500 кг: уже нужна категория <strong>BE</strong>.",
+    "figures": [],
+    "facts": [
+     {
+      "value": "3500 кг",
+      "label": "Машина, не больше"
+     },
+     {
+      "value": "8",
+      "label": "Мест для пассажиров, не больше"
+     },
+     {
+      "value": "750 кг",
+      "label": "Лёгкий прицеп, не больше"
+     },
+     {
+      "value": "4250 кг",
+      "label": "Колёсный трактор, не больше"
+     }
+    ]
+   },
+   {
+    "title": "Три массы",
+    "text": "Все три встречаются в билетах, отличай их по словам.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Без нагрузки</strong>: пустая машина с полным баком и инструментами, без людей и груза.",
+     "<strong>Фактическая</strong>: сколько машина весит прямо сейчас, с людьми и грузом.",
+     "<strong>Разрешённая максимальная</strong>: предел, который допустило государство. Фактическая не должна его превышать."
+    ]
+   },
+   {
+    "title": "Груз и двери",
+    "text": "Груз не должен падать и волочиться, закрывать обзор, фары, поворотники и номера, мешать управлять. Дверь со стороны дороги держи открытой <strong>не дольше, чем нужно</strong>, чтобы сесть или выйти.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Мопед и велосипед",
+    "text": "Все колёса должны касаться дороги: ездить на одном нельзя.",
+    "figures": [],
+    "facts": [
+     {
+      "value": "с 16 лет",
+      "label": "Мопед"
+     },
+     {
+      "value": "с 14 лет",
+      "label": "Велосипед и электросамокат"
+     }
+    ]
    },
    {
     "title": "Цена ошибки с 1 мая 2026",
@@ -177,6 +271,12 @@
     "facts": []
    },
    {
+    "title": "Где остановиться на красный",
+    "text": "У <strong>стоп-линии</strong>. Если её нет: на перекрёстке перед краем дороги, которую пересекаешь, в другом месте перед самим светофором. Пешеходам ты мешать не должен.",
+    "figures": [],
+    "facts": []
+   },
+   {
     "title": "Стрелка сбоку",
     "text": "Горит красный и зелёная стрелка: ехать по стрелке можно, но <strong>уступи всем</strong>, кто едет с других сторон. Стрелка погасла: в её сторону нельзя, даже если основной зелёный.",
     "figures": [
@@ -189,6 +289,59 @@
       "svg": "<svg viewBox=\"0 0 124 144\" role=\"img\" aria-label=\"Светофор\"><rect x=\"26\" y=\"8\" width=\"48\" height=\"128\" rx=\"14\" fill=\"#14181b\"/><circle cx=\"50\" cy=\"32\" r=\"17\" fill=\"#2b3035\" /><circle cx=\"50\" cy=\"72\" r=\"17\" fill=\"#2b3035\" /><circle cx=\"50\" cy=\"112\" r=\"17\" fill=\"#2fd06f\" /><circle cx=\"44\" cy=\"106\" r=\"4\" fill=\"#fff\" opacity=\".55\"/><rect x=\"76\" y=\"92\" width=\"42\" height=\"42\" rx=\"9\" fill=\"#14181b\"/><circle cx=\"97\" cy=\"113\" r=\"16\" fill=\"#2b3035\"/></svg>"
      }
     ],
+    "facts": []
+   },
+   {
+    "title": "Стрелка внутри сигнала",
+    "text": "Такой сигнал значит то же, что обычный, но <strong>только для своего направления</strong>. Зелёная стрелка налево разрешает и <strong>разворот</strong>, если его не запрещает знак или разметка. Чёрный контур стрелки на зелёном показывает, куда ещё можно ехать, и намекает: рядом есть дополнительная секция.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Зелёный загорелся",
+    "text": "Сначала пропусти тех, кто <strong>заканчивает проезд</strong> перекрёстка, и пешеходов, которые не успели дойти. Если зелёный горит уже давно, будь готов остановиться: он может скоро смениться.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Ты уже на перекрёстке",
+    "text": "Въехал на зелёный: заканчивай проезд, даже если на выезде горит красный. Исключение: перед следующим светофором на твоём пути есть <strong>своя стоп-линия</strong>. Тогда слушай и его.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Поворот направо за островком",
+    "text": "Правая полоса отделена приподнятым островком, а светофора справа перед перекрёстком нет. Поворачивай при любом сигнале, но <strong>уступи всем</strong>.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Светофор над полосой",
+    "text": "Он стоит там, где направление полосы меняют в течение дня. Такая полоса называется <strong>реверсивной</strong>.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Красный крест</strong>: по этой полосе ехать нельзя.",
+     "<strong>Зелёная стрелка вниз</strong>: можно.",
+     "<strong>Жёлтая или белая стрелка наискосок</strong>: перестройся в ту сторону.",
+     "<strong>Не горит ничего</strong>: на полосу с двойной прерывистой по бокам въезжать нельзя."
+    ]
+   },
+   {
+    "title": "Светофор у переезда",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Мигает красный</strong>: стой у стоп-линии. Звонок говорит о том же.",
+     "<strong>Мигает жёлтый</strong>: ехать можно, но осторожно.",
+     "<strong>Не горит</strong>: можно, только если поезда не видно."
+    ]
+   },
+   {
+    "title": "Буква Т из четырёх огней",
+    "text": "Четыре желтоватых огня буквой Т: светофор для автобусов на своей полосе. Им можно ехать, когда горит <strong>нижний</strong> и хотя бы один верхний. Для твоей машины он ничего не значит.",
+    "figures": [],
     "facts": []
    },
    {
@@ -377,6 +530,64 @@
     "facts": []
    },
    {
+    "title": "Дорога меняется",
+    "text": "Увидел такой знак: сбрось скорость <strong>заранее</strong>, до опасного места.",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.14\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M28 52 76 76H28Z\" fill=\"#17191c\"/><text x=\"58\" y=\"54\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">12%</text></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.16\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(50 49) scale(0.6)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#17191c\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g><path d=\"M42 62Q36 67 42 71T40 77M58 62Q52 67 58 71T56 77\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.17\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M24 76Q30 58 37 60T50 70 63 58 76 76Z\" fill=\"#17191c\"/></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.21.1\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M38 76V64L44 54V40M62 76V64L56 54V40\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/></svg>"
+     }
+    ],
+    "facts": [],
+    "items": [
+     "<strong>Крутой спуск</strong>: включи пониженную передачу, чтобы не перегреть тормоза.",
+     "<strong>Скользко</strong>: без резкого руля и тормоза.",
+     "<strong>Неровная дорога</strong>: ямы и волны.",
+     "<strong>Сужение</strong>: смотри, с какой стороны на рисунке сдвинута линия."
+    ]
+   },
+   {
+    "title": "Поворот и перекрёсток",
+    "text": "",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.12.1\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M43 76V62Q43 52 52 47L60 42\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.8\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"rotate(0 50 60)\"><path d=\"M36.95 52.5A15 15 0 0 1 57.5 46.95\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(59.3 48) rotate(122)\" d=\"M0-6.3 5.3999999999999995 3H-5.3999999999999995Z\" fill=\"#17191c\"/></g><g transform=\"rotate(120 50 60)\"><path d=\"M36.95 52.5A15 15 0 0 1 57.5 46.95\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(59.3 48) rotate(122)\" d=\"M0-6.3 5.3999999999999995 3H-5.3999999999999995Z\" fill=\"#17191c\"/></g><g transform=\"rotate(240 50 60)\"><path d=\"M36.95 52.5A15 15 0 0 1 57.5 46.95\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(59.3 48) rotate(122)\" d=\"M0-6.3 5.3999999999999995 3H-5.3999999999999995Z\" fill=\"#17191c\"/></g></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.9\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"42\" y=\"36\" width=\"16\" height=\"42\" rx=\"5\"/><circle cx=\"50\" cy=\"44\" r=\"5\" fill=\"#d5232b\"/><circle cx=\"50\" cy=\"57\" r=\"5\" fill=\"#f5b700\"/><circle cx=\"50\" cy=\"70\" r=\"5\" fill=\"#1d9a50\"/></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.22\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M42 48V74\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(42 46) rotate(0)\" d=\"M0-9 8 4H-8Z\" fill=\"#17191c\"/><path d=\"M58 40V64\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(58 68) rotate(180)\" d=\"M0-9 8 4H-8Z\" fill=\"#17191c\"/></svg>"
+     }
+    ],
+    "facts": [],
+    "items": [
+     "<strong>Изогнутая стрелка</strong>: опасный поворот, куда гнётся, туда и дорога.",
+     "<strong>Стрелки по кругу</strong>: впереди круговое движение.",
+     "<strong>Три цветных кружка</strong>: впереди светофор.",
+     "<strong>Две стрелки вверх и вниз</strong>: начинается встречное движение, до этого оно было односторонним."
+    ]
+   },
+   {
     "title": "Треугольник и квадрат",
     "text": "Человек в треугольнике: переход <strong>скоро</strong>. Человек в синем квадрате: переход <strong>здесь</strong>. На экзамене любят эту пару.",
     "figures": [
@@ -390,6 +601,30 @@
      }
     ],
     "facts": []
+   },
+   {
+    "title": "Люди и работы",
+    "text": "",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.24\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(41 62) scale(0.5)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#17191c\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g transform=\"translate(60 64) scale(0.46)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#17191c\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.26\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(45 61) scale(0.55)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#17191c\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path d=\"M53 60 64 76\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M58 76Q66 64 75 76Z\" fill=\"#17191c\"/></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.34\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M45 38H55L53 62H47Z\" fill=\"#17191c\"/><circle cx=\"50\" cy=\"71\" r=\"5\"/></svg>"
+     }
+    ],
+    "facts": [],
+    "items": [
+     "<strong>Бегущие дети</strong>: рядом школа или площадка. Ребёнок может выбежать внезапно.",
+     "<strong>Человек с лопатой</strong>: дорожные работы. Временный знак важнее постоянного.",
+     "<strong>Восклицательный знак</strong>: опасность, для которой нет своей картинки."
+    ]
    },
    {
     "title": "Похожие пары",
@@ -412,6 +647,31 @@
       "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.2\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M30 66V48H48V40H64V34H70V40H72V66Z\" fill=\"#17191c\"/><rect x=\"34\" y=\"51\" width=\"9\" height=\"7\" fill=\"#fff\"/><circle cx=\"38\" cy=\"69\" r=\"5\"/><circle cx=\"51\" cy=\"69\" r=\"5\"/><circle cx=\"65\" cy=\"69\" r=\"5\"/></svg>"
      }
     ],
+    "facts": []
+   },
+   {
+    "title": "Опасности, которые бывают реже",
+    "text": "У каждой своя картинка в треугольнике, и на экзамене спрашивают именно её смысл.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Гравий</strong>: камешки летят из-под колёс.",
+     "<strong>Обвал, лавина</strong>: камни или снег со склона.",
+     "<strong>Боковой ветер</strong>: машину может сдвинуть, держи руль крепче.",
+     "<strong>Самолёт</strong>: низко летают, рядом аэропорт.",
+     "<strong>Разводной мост и паром</strong>: дорога может прерваться."
+    ]
+   },
+   {
+    "title": "Знак повторяют",
+    "text": "Вне города знак ставят <strong>второй раз</strong>, не ближе <strong>50 м</strong> до опасности, если впереди переезд, дети, дорожные работы или набережная. Под знаком есть табличка с расстоянием: верь ей.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Стрелки на щите",
+    "text": "Щит с красными стрелками показывает, <strong>куда уходит дорога</strong>. Стрелки в одну сторону: крутой поворот. В обе стороны: Т-образный перекрёсток или развилка. Такие же щиты ставят на объезде дорожных работ.",
+    "figures": [],
     "facts": []
    }
   ],
@@ -566,6 +826,12 @@
     "facts": []
    },
    {
+    "title": "Что значит уступить на деле",
+    "text": "Другой водитель не должен из-за тебя <strong>тормозить или сворачивать</strong>. Успеваешь проехать, и он этого не заметит: ты уступил. Показывай намерение ясно: заранее сбрось скорость или остановись.",
+    "figures": [],
+    "facts": []
+   },
+   {
     "title": "Узкое место",
     "text": "Где двоим не разъехаться, смотри на свою стрелку, она идёт вверх. <strong>Красная</strong>: ты уступаешь. <strong>Белая на синем</strong>: ты первый.",
     "figures": [
@@ -579,6 +845,54 @@
      }
     ],
     "facts": []
+   },
+   {
+    "title": "Толстая и тонкая линия",
+    "text": "Жирная линия: <strong>твоя дорога, она главная</strong>. Тонкая линия: боковая, второстепенная. Линия может подходить с одной стороны или с обеих, на твой приоритет это не влияет.",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.7.1\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M50 38V76\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path d=\"M33 58H67\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.6\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M38 47 62 73M62 47 38 73\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></svg>"
+     }
+    ],
+    "facts": []
+   },
+   {
+    "title": "Знаков нет, но дороги разные",
+    "text": "Главную можно узнать по покрытию.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "Асфальт, бетон, брусчатка <strong>главнее</strong> щебня и грунта.",
+     "Щебень <strong>главнее</strong> грунта.",
+     "Короткий кусок асфальта перед самым перекрёстком <strong>не делает</strong> грунтовку главной.",
+     "Покрытие не разобрать из-за темноты, снега или грязи: считай, что ты на <strong>второстепенной</strong>."
+    ]
+   },
+   {
+    "title": "Главная поворачивает",
+    "text": "Главная дорога может свернуть на перекрёстке, её путь показывает табличка под знаком. Едет первым тот, кто на жирной линии, даже если он поворачивает.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Где стоят знаки",
+    "text": "STOP и «Уступите» стоят у самого перекрёстка, знаки узкого места прямо перед сужением. Предупреждающие знаки ставят заранее.",
+    "figures": [],
+    "facts": [
+     {
+      "value": "50–100 м",
+      "label": "Заранее, в городе"
+     },
+     {
+      "value": "150–300 м",
+      "label": "Заранее, вне города"
+     }
+    ]
    }
   ],
   "questions": [
@@ -704,14 +1018,9 @@
     "facts": []
    },
    {
-    "title": "Равные дороги: помеха справа",
-    "text": "Уступи тому, кто приближается <strong>справа</strong>. Здесь синяя справа от красной, значит первой едет синяя.",
-    "figures": [
-     {
-      "kind": "junction",
-      "svg": "<svg viewBox=\"-150 -150 300 300\" role=\"img\" aria-label=\"Перекрёсток\"><rect x=\"-150\" y=\"-150\" width=\"300\" height=\"300\" fill=\"var(--scene-ground)\"/><g transform=\"translate(-100 -100)\"><circle cx=\"6\" cy=\"7\" r=\"25\" fill=\"#0002\"/><circle r=\"25\" fill=\"var(--scene-tree)\"/><circle cx=\"-6\" cy=\"-7\" r=\"15\" fill=\"var(--scene-tree-light)\"/></g><g transform=\"translate(100 -100)\"><circle cx=\"6\" cy=\"7\" r=\"25\" fill=\"#0002\"/><circle r=\"25\" fill=\"var(--scene-tree)\"/><circle cx=\"-6\" cy=\"-7\" r=\"15\" fill=\"var(--scene-tree-light)\"/></g><g transform=\"translate(-100 100)\"><circle cx=\"6\" cy=\"7\" r=\"25\" fill=\"#0002\"/><circle r=\"25\" fill=\"var(--scene-tree)\"/><circle cx=\"-6\" cy=\"-7\" r=\"15\" fill=\"var(--scene-tree-light)\"/></g><g transform=\"translate(100 100)\"><circle cx=\"6\" cy=\"7\" r=\"25\" fill=\"#0002\"/><circle r=\"25\" fill=\"var(--scene-tree)\"/><circle cx=\"-6\" cy=\"-7\" r=\"15\" fill=\"var(--scene-tree-light)\"/></g><path d=\"M-34-150H34V-34H150V34H34V150H-34V34H-150V-34H-34Z\" fill=\"var(--scene-road)\"/><g transform=\"rotate(0)\"><path d=\"M0 48V150\" stroke=\"#fff\" stroke-width=\"2.500\" stroke-dasharray=\"11 9\"/></g><g transform=\"rotate(-90)\"><path d=\"M0 48V150\" stroke=\"#fff\" stroke-width=\"2.500\" stroke-dasharray=\"11 9\"/></g><g transform=\"rotate(-180)\"><path d=\"M0 48V150\" stroke=\"#fff\" stroke-width=\"2.500\" stroke-dasharray=\"11 9\"/></g><g transform=\"rotate(-270)\"><path d=\"M0 48V150\" stroke=\"#fff\" stroke-width=\"2.500\" stroke-dasharray=\"11 9\"/></g><g transform=\"rotate(0)\"><path class=\"way\" id=\"w0\" d=\"M17 88V-150\" fill=\"none\" stroke=\"#e0353b\" stroke-width=\"4\" stroke-dasharray=\"3 8\" stroke-linecap=\"round\"/><path d=\"M17-66 9-52H25Z\" fill=\"#e0353b\" stroke=\"#0004\"/></g><g transform=\"rotate(-90)\"><path class=\"way\" id=\"w1\" d=\"M17 88V-150\" fill=\"none\" stroke=\"#2f7be0\" stroke-width=\"4\" stroke-dasharray=\"3 8\" stroke-linecap=\"round\"/><path d=\"M17-66 9-52H25Z\" fill=\"#2f7be0\" stroke=\"#0004\"/></g><g class=\"car\" data-i=\"0\" transform=\"rotate(0) translate(17 88)\" ><circle r=\"32\" fill=\"#0000\"/><g ><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"7\" fill=\"#0005\" transform=\"translate(2 3)\"/><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"7\" fill=\"#e0353b\"/><path d=\"M-9-9Q0-14 9-9L7 0H-7Z\" fill=\"#1c2a36\"/><path d=\"M-7 10H7L9 16Q0 19-9 16Z\" fill=\"#1c2a36\"/><path d=\"M-10-19h5M5-19h5\" stroke=\"#fff8c9\" stroke-width=\"3\"/><path d=\"M-10 20h5M5 20h5\" stroke=\"#a5161b\" stroke-width=\"2.500\"/></g></g><g class=\"car\" data-i=\"1\" transform=\"rotate(-90) translate(17 88)\" ><circle r=\"32\" fill=\"#0000\"/><g ><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"7\" fill=\"#0005\" transform=\"translate(2 3)\"/><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"7\" fill=\"#2f7be0\"/><path d=\"M-9-9Q0-14 9-9L7 0H-7Z\" fill=\"#1c2a36\"/><path d=\"M-7 10H7L9 16Q0 19-9 16Z\" fill=\"#1c2a36\"/><path d=\"M-10-19h5M5-19h5\" stroke=\"#fff8c9\" stroke-width=\"3\"/><path d=\"M-10 20h5M5 20h5\" stroke=\"#a5161b\" stroke-width=\"2.500\"/></g></g></svg>"
-     }
-    ],
+    "title": "Регулируемый или нет",
+    "text": "<strong>Регулируемый</strong>: очередь задаёт светофор или регулировщик. <strong>Нерегулируемый</strong>: светофора нет, он не работает или мигает жёлтым. Тогда смотри на знаки, а без знаков на правую сторону.",
+    "figures": [],
     "facts": []
    },
    {
@@ -721,6 +1030,17 @@
      {
       "kind": "junction",
       "svg": "<svg viewBox=\"-150 -150 300 300\" role=\"img\" aria-label=\"Перекрёсток\"><rect x=\"-150\" y=\"-150\" width=\"300\" height=\"300\" fill=\"var(--scene-ground)\"/><g transform=\"translate(-100 -100)\"><circle cx=\"6\" cy=\"7\" r=\"25\" fill=\"#0002\"/><circle r=\"25\" fill=\"var(--scene-tree)\"/><circle cx=\"-6\" cy=\"-7\" r=\"15\" fill=\"var(--scene-tree-light)\"/></g><g transform=\"translate(100 -100)\"><circle cx=\"6\" cy=\"7\" r=\"25\" fill=\"#0002\"/><circle r=\"25\" fill=\"var(--scene-tree)\"/><circle cx=\"-6\" cy=\"-7\" r=\"15\" fill=\"var(--scene-tree-light)\"/></g><g transform=\"translate(-100 100)\"><circle cx=\"6\" cy=\"7\" r=\"25\" fill=\"#0002\"/><circle r=\"25\" fill=\"var(--scene-tree)\"/><circle cx=\"-6\" cy=\"-7\" r=\"15\" fill=\"var(--scene-tree-light)\"/></g><g transform=\"translate(100 100)\"><circle cx=\"6\" cy=\"7\" r=\"25\" fill=\"#0002\"/><circle r=\"25\" fill=\"var(--scene-tree)\"/><circle cx=\"-6\" cy=\"-7\" r=\"15\" fill=\"var(--scene-tree-light)\"/></g><path d=\"M-34-150H34V-34H150V34H34V150H-34V34H-150V-34H-34Z\" fill=\"var(--scene-road)\"/><g transform=\"rotate(0)\"><path d=\"M0 48V150\" stroke=\"#fff\" stroke-width=\"2.500\" stroke-dasharray=\"11 9\"/><path d=\"M3 44H32\" stroke=\"#fff\" stroke-width=\"4\" stroke-dasharray=\"6 4\"/></g><g transform=\"translate(37 43) scale(.3)\"><path d=\"M50 91 6 14H94Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 88 8 15H92Z\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\" stroke-linejoin=\"round\"/></g><g transform=\"rotate(-90)\"><path d=\"M0 48V150\" stroke=\"#fff\" stroke-width=\"2.500\" stroke-dasharray=\"11 9\"/></g><g transform=\"translate(43 -67) scale(.3)\"><rect x=\"17\" y=\"17\" width=\"66\" height=\"66\" rx=\"6\" transform=\"rotate(45 50 50)\" fill=\"#fff\" stroke=\"#17191c\" stroke-width=\"2.5\"/><rect x=\"28\" y=\"28\" width=\"44\" height=\"44\" rx=\"3\" transform=\"rotate(45 50 50)\" fill=\"#f7c600\" stroke=\"#17191c\" stroke-width=\"2\"/></g><g transform=\"rotate(-180)\"><path d=\"M0 48V150\" stroke=\"#fff\" stroke-width=\"2.500\" stroke-dasharray=\"11 9\"/><path d=\"M3 44H32\" stroke=\"#fff\" stroke-width=\"4\" stroke-dasharray=\"6 4\"/></g><g transform=\"translate(-67 -73) scale(.3)\"><path d=\"M50 91 6 14H94Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 88 8 15H92Z\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\" stroke-linejoin=\"round\"/></g><g transform=\"rotate(-270)\"><path d=\"M0 48V150\" stroke=\"#fff\" stroke-width=\"2.500\" stroke-dasharray=\"11 9\"/></g><g transform=\"translate(-73 37) scale(.3)\"><rect x=\"17\" y=\"17\" width=\"66\" height=\"66\" rx=\"6\" transform=\"rotate(45 50 50)\" fill=\"#fff\" stroke=\"#17191c\" stroke-width=\"2.5\"/><rect x=\"28\" y=\"28\" width=\"44\" height=\"44\" rx=\"3\" transform=\"rotate(45 50 50)\" fill=\"#f7c600\" stroke=\"#17191c\" stroke-width=\"2\"/></g><g transform=\"rotate(0)\"><path class=\"way\" id=\"w0\" d=\"M17 88V-150\" fill=\"none\" stroke=\"#e0353b\" stroke-width=\"4\" stroke-dasharray=\"3 8\" stroke-linecap=\"round\"/><path d=\"M17-66 9-52H25Z\" fill=\"#e0353b\" stroke=\"#0004\"/></g><g transform=\"rotate(-270)\"><path class=\"way\" id=\"w1\" d=\"M17 88V-150\" fill=\"none\" stroke=\"#f3b90c\" stroke-width=\"4\" stroke-dasharray=\"3 8\" stroke-linecap=\"round\"/><path d=\"M17-66 9-52H25Z\" fill=\"#f3b90c\" stroke=\"#0004\"/></g><g class=\"car\" data-i=\"0\" transform=\"rotate(0) translate(17 88)\" ><circle r=\"32\" fill=\"#0000\"/><g ><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"7\" fill=\"#0005\" transform=\"translate(2 3)\"/><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"7\" fill=\"#e0353b\"/><path d=\"M-9-9Q0-14 9-9L7 0H-7Z\" fill=\"#1c2a36\"/><path d=\"M-7 10H7L9 16Q0 19-9 16Z\" fill=\"#1c2a36\"/><path d=\"M-10-19h5M5-19h5\" stroke=\"#fff8c9\" stroke-width=\"3\"/><path d=\"M-10 20h5M5 20h5\" stroke=\"#a5161b\" stroke-width=\"2.500\"/></g></g><g class=\"car\" data-i=\"1\" transform=\"rotate(-270) translate(17 88)\" ><circle r=\"32\" fill=\"#0000\"/><g ><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"7\" fill=\"#0005\" transform=\"translate(2 3)\"/><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"7\" fill=\"#f3b90c\"/><path d=\"M-9-9Q0-14 9-9L7 0H-7Z\" fill=\"#1c2a36\"/><path d=\"M-7 10H7L9 16Q0 19-9 16Z\" fill=\"#1c2a36\"/><path d=\"M-10-19h5M5-19h5\" stroke=\"#fff8c9\" stroke-width=\"3\"/><path d=\"M-10 20h5M5 20h5\" stroke=\"#a5161b\" stroke-width=\"2.500\"/></g></g></svg>"
+     }
+    ],
+    "facts": []
+   },
+   {
+    "title": "Равные дороги: помеха справа",
+    "text": "Уступи тому, кто приближается <strong>справа</strong>. Здесь синяя справа от красной, значит первой едет синяя.",
+    "figures": [
+     {
+      "kind": "junction",
+      "svg": "<svg viewBox=\"-150 -150 300 300\" role=\"img\" aria-label=\"Перекрёсток\"><rect x=\"-150\" y=\"-150\" width=\"300\" height=\"300\" fill=\"var(--scene-ground)\"/><g transform=\"translate(-100 -100)\"><circle cx=\"6\" cy=\"7\" r=\"25\" fill=\"#0002\"/><circle r=\"25\" fill=\"var(--scene-tree)\"/><circle cx=\"-6\" cy=\"-7\" r=\"15\" fill=\"var(--scene-tree-light)\"/></g><g transform=\"translate(100 -100)\"><circle cx=\"6\" cy=\"7\" r=\"25\" fill=\"#0002\"/><circle r=\"25\" fill=\"var(--scene-tree)\"/><circle cx=\"-6\" cy=\"-7\" r=\"15\" fill=\"var(--scene-tree-light)\"/></g><g transform=\"translate(-100 100)\"><circle cx=\"6\" cy=\"7\" r=\"25\" fill=\"#0002\"/><circle r=\"25\" fill=\"var(--scene-tree)\"/><circle cx=\"-6\" cy=\"-7\" r=\"15\" fill=\"var(--scene-tree-light)\"/></g><g transform=\"translate(100 100)\"><circle cx=\"6\" cy=\"7\" r=\"25\" fill=\"#0002\"/><circle r=\"25\" fill=\"var(--scene-tree)\"/><circle cx=\"-6\" cy=\"-7\" r=\"15\" fill=\"var(--scene-tree-light)\"/></g><path d=\"M-34-150H34V-34H150V34H34V150H-34V34H-150V-34H-34Z\" fill=\"var(--scene-road)\"/><g transform=\"rotate(0)\"><path d=\"M0 48V150\" stroke=\"#fff\" stroke-width=\"2.500\" stroke-dasharray=\"11 9\"/></g><g transform=\"rotate(-90)\"><path d=\"M0 48V150\" stroke=\"#fff\" stroke-width=\"2.500\" stroke-dasharray=\"11 9\"/></g><g transform=\"rotate(-180)\"><path d=\"M0 48V150\" stroke=\"#fff\" stroke-width=\"2.500\" stroke-dasharray=\"11 9\"/></g><g transform=\"rotate(-270)\"><path d=\"M0 48V150\" stroke=\"#fff\" stroke-width=\"2.500\" stroke-dasharray=\"11 9\"/></g><g transform=\"rotate(0)\"><path class=\"way\" id=\"w0\" d=\"M17 88V-150\" fill=\"none\" stroke=\"#e0353b\" stroke-width=\"4\" stroke-dasharray=\"3 8\" stroke-linecap=\"round\"/><path d=\"M17-66 9-52H25Z\" fill=\"#e0353b\" stroke=\"#0004\"/></g><g transform=\"rotate(-90)\"><path class=\"way\" id=\"w1\" d=\"M17 88V-150\" fill=\"none\" stroke=\"#2f7be0\" stroke-width=\"4\" stroke-dasharray=\"3 8\" stroke-linecap=\"round\"/><path d=\"M17-66 9-52H25Z\" fill=\"#2f7be0\" stroke=\"#0004\"/></g><g class=\"car\" data-i=\"0\" transform=\"rotate(0) translate(17 88)\" ><circle r=\"32\" fill=\"#0000\"/><g ><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"7\" fill=\"#0005\" transform=\"translate(2 3)\"/><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"7\" fill=\"#e0353b\"/><path d=\"M-9-9Q0-14 9-9L7 0H-7Z\" fill=\"#1c2a36\"/><path d=\"M-7 10H7L9 16Q0 19-9 16Z\" fill=\"#1c2a36\"/><path d=\"M-10-19h5M5-19h5\" stroke=\"#fff8c9\" stroke-width=\"3\"/><path d=\"M-10 20h5M5 20h5\" stroke=\"#a5161b\" stroke-width=\"2.500\"/></g></g><g class=\"car\" data-i=\"1\" transform=\"rotate(-90) translate(17 88)\" ><circle r=\"32\" fill=\"#0000\"/><g ><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"7\" fill=\"#0005\" transform=\"translate(2 3)\"/><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"7\" fill=\"#2f7be0\"/><path d=\"M-9-9Q0-14 9-9L7 0H-7Z\" fill=\"#1c2a36\"/><path d=\"M-7 10H7L9 16Q0 19-9 16Z\" fill=\"#1c2a36\"/><path d=\"M-10-19h5M5-19h5\" stroke=\"#fff8c9\" stroke-width=\"3\"/><path d=\"M-10 20h5M5 20h5\" stroke=\"#a5161b\" stroke-width=\"2.500\"/></g></g></svg>"
      }
     ],
     "facts": []
@@ -737,10 +1057,58 @@
     "facts": []
    },
    {
+    "title": "Главная поворачивает",
+    "text": "Решай в два шага.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "Сначала едут <strong>все, кто на главной</strong>. Между собой они разъезжаются как на равных дорогах: уступи тому, кто справа.",
+     "Потом едут <strong>все со второстепенной</strong>, и между собой у них то же правило."
+    ]
+   },
+   {
+    "title": "Трамвай",
+    "text": "На равных дорогах трамвай едет <strong>первым</strong>, откуда бы ни ехал и куда бы ни поворачивал. На зелёный тоже, если путь открыт и ему, и тебе. Но если он на второстепенной, а ты на главной, первым едешь ты.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Стрелка вместе с красным",
+    "text": "Едешь по зелёной стрелке, а основной сигнал красный или жёлтый: <strong>уступи всем</strong> с других сторон. Для трамвая правило такое же.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Поворачиваешь: помни о пешеходах",
+    "text": "На дороге, куда ты сворачиваешь, могут идти люди. Поворачивай медленно и <strong>пропусти их</strong>, даже если там нет ни зебры, ни светофора.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Островок посередине",
+    "text": "Островок или тумбу на оси дороги с двусторонним движением объезжай <strong>только справа</strong>, если знак не говорит другое.",
+    "figures": [],
+    "facts": []
+   },
+   {
     "title": "Не запирай перекрёсток",
     "text": "Впереди затор? Не выезжай на перекрёсток даже на зелёный: застрянешь и перекроешь дорогу остальным.",
     "figures": [],
     "facts": []
+   },
+   {
+    "title": "Как решать билет про очередь",
+    "text": "Ответь на вопросы по порядку и остановись на первом «да».",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "Есть машина с <strong>синим маячком и сиреной</strong>? Она первая.",
+     "Кому-то горит <strong>красный</strong>? Он стоит.",
+     "Есть <strong>главная</strong> дорога? Сначала едут все с неё.",
+     "Есть <strong>трамвай</strong> на равных условиях? Он раньше машин.",
+     "У кого <strong>справа пусто</strong>? Он едет.",
+     "Кто поворачивает <strong>налево</strong>? Он ждёт встречных."
+    ]
    }
   ],
   "questions": [
@@ -915,6 +1283,69 @@
     "facts": []
    },
    {
+    "title": "До какого места действует знак",
+    "text": "",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.21\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"#fff\" stroke=\"#17191c\" stroke-width=\"2\"/><g transform=\"translate(33 52) scale(0.72)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#b9bec4\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g><g transform=\"translate(67 52) scale(0.72)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#b9bec4\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g><path d=\"M15 67 67 15\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M21 73 73 21\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M27 79 79 27\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M33 85 85 33\" stroke=\"#17191c\" stroke-width=\"2.6\"/></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.25\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"#fff\" stroke=\"#17191c\" stroke-width=\"2\"/><text x=\"50\" y=\"64\" font-size=\"40\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#b9bec4\" font-family=\"inherit\">50</text><path d=\"M15 67 67 15\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M21 73 73 21\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M27 79 79 27\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M33 85 85 33\" stroke=\"#17191c\" stroke-width=\"2.6\"/></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.31\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"#fff\" stroke=\"#17191c\" stroke-width=\"2\"/><path d=\"M15 67 67 15\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M21 73 73 21\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M27 79 79 27\" stroke=\"#17191c\" stroke-width=\"2.6\"/><path d=\"M33 85 85 33\" stroke=\"#17191c\" stroke-width=\"2.6\"/></svg>"
+     }
+    ],
+    "facts": [],
+    "items": [
+     "Скорость, обгон, сигнал, стоянка: от знака <strong>до ближайшего перекрёстка</strong>. Перекрёстка нет: до конца города или села.",
+     "Знаки поворотов: только <strong>на перекрёстке, перед которым стоят</strong>.",
+     "Остановка и стоянка: только <strong>на той стороне дороги</strong>, где стоит знак.",
+     "Раньше запрет снимает знак конца зоны. Точную длину может указать табличка."
+    ]
+   },
+   {
+    "title": "Кому закрыт проезд",
+    "text": "На знаке нарисован тот, <strong>кому нельзя</strong>: машина, велосипед, пешеход, грузовик, трактор.",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.3\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><g transform=\"translate(50 50) scale(1.15)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#17191c\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.9\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><g fill=\"none\" stroke=\"#17191c\" stroke-width=\"4\"><circle cx=\"30\" cy=\"58\" r=\"13\"/><circle cx=\"70\" cy=\"58\" r=\"13\"/><path d=\"M30 58 42 38H62L70 58M42 38 51 58H30M51 58 62 38 60 31H67M37 33H46\"/></g></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.10\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><g transform=\"translate(50 52) scale(0.95)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#17191c\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path d=\"M22 22 78 78\" stroke=\"#d5232b\" stroke-width=\"8\"/></svg>"
+     }
+    ],
+    "facts": []
+   },
+   {
+    "title": "Кому можно",
+    "text": "Билеты любят исключения.",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.2\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.1\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#d5232b\"/><rect x=\"18\" y=\"41\" width=\"64\" height=\"18\" rx=\"2\" fill=\"#fff\"/></svg>"
+     }
+    ],
+    "facts": [],
+    "items": [
+     "Кто <strong>живёт или работает</strong> в зоне: едет под «Движение запрещено» и под знаки, где нарисован вид транспорта. Под кирпич нельзя.",
+     "<strong>Автобус на маршруте</strong>: ему не мешают кирпич, «Движение запрещено», запреты поворотов, разворота и остановки. Скорость и габариты он соблюдает."
+    ]
+   },
+   {
     "title": "Остановка и стоянка",
     "text": "Считай полосы. <strong>Крест</strong>: нельзя ни стоять, ни останавливаться. <strong>Одна полоса</strong>: нельзя только стоять. Одна палочка: нечётные числа. Две: чётные.",
     "figures": [
@@ -948,6 +1379,52 @@
      {
       "kind": "sign",
       "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.19\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><path d=\"M62 76V42Q62 26 48 26T34 42V56\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(34 62) rotate(180)\" d=\"M0-15 13 6H-13Z\" fill=\"#17191c\"/><path d=\"M22 22 78 78\" stroke=\"#d5232b\" stroke-width=\"8\"/></svg>"
+     }
+    ],
+    "facts": []
+   },
+   {
+    "title": "Обгон и скорость",
+    "text": "«Обгон запрещён»: нельзя обгонять никого, <strong>кроме тех, кто едет медленнее 30 км/ч</strong>. «Ограничение скорости» запрещает ехать быстрее числа на знаке.",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.20\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><g transform=\"translate(33 52) scale(0.72)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#d5232b\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g><g transform=\"translate(67 52) scale(0.72)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#17191c\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.24\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><text x=\"50\" y=\"64\" font-size=\"40\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">50</text></svg>"
+     }
+    ],
+    "facts": []
+   },
+   {
+    "title": "Масса и размеры",
+    "text": "Сравнивай с тем, что есть <strong>сейчас</strong>, вместе с грузом.",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.11\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><text x=\"50\" y=\"61\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">5т</text></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.13\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><text x=\"50\" y=\"58\" font-size=\"21\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">3,5м</text><path d=\"M50 34 42 20H58ZM50 66 42 80H58Z\" fill=\"#17191c\"/></svg>"
+     }
+    ],
+    "facts": [],
+    "items": [
+     "<strong>Число с буквой т</strong>: фактическая масса.",
+     "<strong>Стрелки сверху и снизу</strong>: высота.",
+     "<strong>Стрелки по бокам</strong>: ширина."
+    ]
+   },
+   {
+    "title": "Сигналить нельзя",
+    "text": "Перечёркнутый гудок запрещает звуковой сигнал. Исключение одно: <strong>предотвратить аварию</strong>.",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.26\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#fff\" stroke=\"#d5232b\" stroke-width=\"10\"/><path d=\"M24 44H34L62 34V64L34 56H24ZM66 42H74V56H66Z\" fill=\"#17191c\"/><path d=\"M22 22 78 78\" stroke=\"#d5232b\" stroke-width=\"8\"/></svg>"
      }
     ],
     "facts": []
@@ -1146,6 +1623,32 @@
     "facts": []
    },
    {
+    "title": "Скорость не ниже",
+    "text": "Синий круг с числом: <strong>не медленнее</strong> этого числа. Верхний предел остаётся обычным. Например, в городе знак «50» значит от 50 до 60 км/ч.",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 4.6\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#1f5fb4\"/><text x=\"50\" y=\"65\" font-size=\"42\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"inherit\">50</text></svg>"
+     }
+    ],
+    "facts": []
+   },
+   {
+    "title": "Дорожки",
+    "text": "Велосипед в синем круге: дорожка для велосипедов. Человек: только для пешеходов. Машине туда нельзя.",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 4.4\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#1f5fb4\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"><circle cx=\"30\" cy=\"58\" r=\"13\"/><circle cx=\"70\" cy=\"58\" r=\"13\"/><path d=\"M30 58 42 38H62L70 58M42 38 51 58H30M51 58 62 38 60 31H67M37 33H46\"/></g></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 4.5\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"#1f5fb4\"/><g transform=\"translate(50 54) scale(0.95)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#fff\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g></svg>"
+     }
+    ],
+    "facts": []
+   },
+   {
     "title": "Начался особый режим",
     "text": "<strong>Белая табличка с названием</strong>: город, до 60. <strong>Зелёный с дорогой</strong>: автомагистраль, до 110. <strong>Дом, мяч и люди</strong>: жилая зона, до 20.",
     "figures": [
@@ -1165,6 +1668,21 @@
     "facts": []
    },
    {
+    "title": "Конец режима",
+    "text": "Тот же рисунок с <strong>красной полосой наискосок</strong>: режим закончился. Выехал из города: до 90 км/ч. Выехал из жилой зоны: уступи всем.",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.24.1\"><rect x=\"1\" y=\"28\" width=\"98\" height=\"44\" rx=\"5\" fill=\"#fff\" stroke=\"#17191c\" stroke-width=\"3\"/><text x=\"50\" y=\"57\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">თბილისი</text><path d=\"M6 70 94 30\" stroke=\"#d5232b\" stroke-width=\"5\"/></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.22\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><g transform=\"translate(38 66) scale(0.62)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#fff\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g transform=\"translate(60 24) scale(0.6)\"><path d=\"M-19-2-14-15Q-13-18-9-18H9Q13-18 14-15L19-2Q23 0 23 4V14H17V19H9V14H-9V19H-17V14H-23V4Q-23 0-19-2Z\" fill=\"#fff\"/><path d=\"M-13-3-10-13H10L13-3Z\" fill=\"#fff\"/><circle cx=\"-15\" cy=\"5\" r=\"3\" fill=\"#fff\"/><circle cx=\"15\" cy=\"5\" r=\"3\" fill=\"#fff\"/></g><g transform=\"translate(64 74) scale(0.42)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#fff\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path d=\"M20 92 80 8\" stroke=\"#d5232b\" stroke-width=\"7\"/></svg>"
+     }
+    ],
+    "facts": []
+   },
+   {
     "title": "Полосы и направления",
     "text": "<strong>Белая стрелка на квадрате</strong>: одностороннее движение. <strong>Автобус со стрелкой</strong>: полоса маршрутного транспорта. За езду по ней 100 ₾ и 15 баллов.",
     "figures": [
@@ -1175,6 +1693,46 @@
      {
       "kind": "sign",
       "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.14\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><path d=\"M50 52V30\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(50 26) rotate(0)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><g transform=\"translate(50 70) scale(0.8)\"><rect x=\"-26\" y=\"-14\" width=\"52\" height=\"25\" rx=\"4\" fill=\"#fff\"/><path d=\"M-22-9H-11V0H-22ZM-8-9H3V0H-8ZM6-9H17V0H6Z\" fill=\"#1f5fb4\"/><circle cx=\"-14\" cy=\"12\" r=\"6\" fill=\"#fff\" stroke=\"#1f5fb4\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"12\" r=\"6\" fill=\"#fff\" stroke=\"#1f5fb4\" stroke-width=\"2\"/></g></svg>"
+     }
+    ],
+    "facts": []
+   },
+   {
+    "title": "Полоса автобусов",
+    "text": "Ехать и останавливаться на ней нельзя. Но если её отделяет <strong>прерывистая</strong> линия, перед поворотом нужно <strong>перестроиться на неё</strong>. Высадить пассажира у правого края можно, если не мешаешь автобусам.",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.14\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><path d=\"M50 52V30\" fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(50 26) rotate(0)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/><g transform=\"translate(50 70) scale(0.8)\"><rect x=\"-26\" y=\"-14\" width=\"52\" height=\"25\" rx=\"4\" fill=\"#fff\"/><path d=\"M-22-9H-11V0H-22ZM-8-9H3V0H-8ZM6-9H17V0H6Z\" fill=\"#1f5fb4\"/><circle cx=\"-14\" cy=\"12\" r=\"6\" fill=\"#fff\" stroke=\"#1f5fb4\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"12\" r=\"6\" fill=\"#fff\" stroke=\"#1f5fb4\" stroke-width=\"2\"/></g></svg>"
+     }
+    ],
+    "facts": []
+   },
+   {
+    "title": "Полоса, которая меняет направление",
+    "text": "Это <strong>реверсивное движение</strong>: утром полоса ведёт в город, вечером обратно. Поворачиваешь на такую дорогу: сначала займи <strong>крайнюю правую</strong> полосу. Перестраивайся, когда убедишься, что соседняя открыта в твою сторону.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Знаки на самом месте",
+    "text": "Прямоугольник стоит <strong>там, где всё происходит</strong>: остановка автобуса, переход, лежачий полицейский, разворот, тупик.",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.16\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"24\" width=\"52\" height=\"46\" rx=\"3\" fill=\"#fff\"/><g transform=\"translate(50 47) scale(0.85)\"><rect x=\"-26\" y=\"-14\" width=\"52\" height=\"25\" rx=\"4\" fill=\"#17191c\"/><path d=\"M-22-9H-11V0H-22ZM-8-9H3V0H-8ZM6-9H17V0H6Z\" fill=\"#fff\"/><circle cx=\"-14\" cy=\"12\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"12\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/></g></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.20\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><path d=\"M50 20 82 74H18Z\" fill=\"#fff\"/><path d=\"M32 68Q50 44 68 68Z\"/></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 7.3.1\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><path d=\"M62 76V42Q62 26 48 26T34 42V56\" fill=\"none\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"stroke-linecap:butt\"/><path transform=\"translate(34 62) rotate(180)\" d=\"M0-15 13 6H-13Z\" fill=\"#fff\"/></svg>"
+     },
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 7.8.1\"><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"9\" fill=\"#fff\"/><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"7\" fill=\"#1f5fb4\"/><path d=\"M50 86V34\" stroke=\"#fff\" stroke-width=\"13\"/><rect x=\"26\" y=\"20\" width=\"48\" height=\"16\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"3\"/></svg>"
      }
     ],
     "facts": []
@@ -1201,6 +1759,41 @@
      }
     ],
     "facts": []
+   },
+   {
+    "title": "Табличка под знаком",
+    "text": "Белая табличка уточняет главный знак.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Только метры</strong>: через сколько начнётся.",
+     "<strong>Метры между стрелками вверх</strong>: сколько это тянется.",
+     "<strong>Стрелка вниз под знаком стоянки</strong>: здесь запрет заканчивается.",
+     "<strong>Метры и стрелка вбок</strong>: действует вдоль этой стороны или до объекта в стороне от дороги.",
+     "<strong>Машина или грузовик</strong>: для кого действует.",
+     "<strong>Молотки</strong>: рабочие дни. <strong>Красная звёздочка</strong>: выходные и праздники.",
+     "<strong>Туча с дождём</strong>: только на мокрой дороге."
+    ]
+   },
+   {
+    "title": "Временный знак",
+    "text": "Знак на переносной подставке или на машине дорожников спорит с постоянным? Выполняй <strong>временный</strong>.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Знаки на машинах",
+    "text": "Буквы на них грузинские, поэтому запомни их как рисунки.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>ს</strong> в треугольнике: учебная машина. Такая будет у тебя на уроках.",
+     "<strong>კ</strong> в треугольнике: шипованные шины, знак только сзади.",
+     "<strong>Дети в жёлтом квадрате</strong>: автобус везёт группу детей.",
+     "<strong>Оранжевый прямоугольник</strong>: опасный груз.",
+     "<strong>Жёлтый круг с тремя точками</strong>: водитель плохо слышит.",
+     "<strong>Красно-белые полосы</strong>: груз торчит за габариты."
+    ]
    }
   ],
   "questions": [
@@ -1359,6 +1952,24 @@
     "facts": []
    },
    {
+    "title": "Когда можно пересечь прерывистую",
+    "text": "Держись своей полосы. Через прерывистую линию переезжают, когда есть причина: объезд, обгон, поворот, остановка, разворот.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Двойная прерывистая",
+    "text": "Так отмечают <strong>реверсивную полосу</strong>: её направление меняется. Смотри на светофор над полосой. Не горит: въезжать нельзя.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Стоп-линия",
+    "text": "Широкая белая черта поперёк полосы: здесь ждут на красный. Загорелся жёлтый, а без резкого торможения уже не остановиться: <strong>проезжай</strong>, это разрешено.",
+    "figures": [],
+    "facts": []
+   },
+   {
     "title": "Жёлтая у края",
     "text": "<strong>Жёлтая сплошная</strong>: нельзя останавливаться. <strong>Жёлтая прерывистая</strong>: нельзя стоять. Как знаки с крестом и с одной полосой.",
     "figures": [
@@ -1367,6 +1978,26 @@
       "svg": "<svg viewBox=\"0 0 300 150\" role=\"img\" aria-label=\"Участок дороги\"><rect width=\"300\" height=\"150\" fill=\"var(--scene-ground)\"/><rect y=\"22\" width=\"300\" height=\"106\" fill=\"var(--scene-road)\"/><path d=\"M0 28H300M0 122H300\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M0 75H300\" stroke=\"#fff\" stroke-width=\"3\" stroke-dasharray=\"26 18\"/><path d=\"M0 118H150\" stroke=\"#f3b90c\" stroke-width=\"5\"/><path d=\"M150 118H300\" stroke=\"#f3b90c\" stroke-width=\"5\" stroke-dasharray=\"18 14\"/><g transform=\"translate(80 99) rotate(90)\"><g ><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"7\" fill=\"#0005\" transform=\"translate(2 3)\"/><rect x=\"-12\" y=\"-21\" width=\"24\" height=\"42\" rx=\"7\" fill=\"#f3f4f1\"/><path d=\"M-9-9Q0-14 9-9L7 0H-7Z\" fill=\"#1c2a36\"/><path d=\"M-7 10H7L9 16Q0 19-9 16Z\" fill=\"#1c2a36\"/><path d=\"M-10-19h5M5-19h5\" stroke=\"#fff8c9\" stroke-width=\"3\"/><path d=\"M-10 20h5M5 20h5\" stroke=\"#a5161b\" stroke-width=\"2.500\"/></g></g></svg>"
      }
     ],
+    "facts": []
+   },
+   {
+    "title": "Рисунки и надписи на асфальте",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>BUS</strong>: полоса автобусов.",
+     "<strong>Буква и номер</strong>: номер дороги.",
+     "<strong>Стрелки на полосах</strong>: куда можно ехать с этой полосы.",
+     "<strong>Изогнутые стрелки посередине полосы</strong>: она скоро кончится, перестраивайся.",
+     "<strong>Жёлтый зигзаг у края</strong>: остановка автобусов и стоянка такси.",
+     "<strong>Красная полоса с белыми квадратами поперёк дороги</strong>: здесь её пересекает велодорожка."
+    ]
+   },
+   {
+    "title": "Полосы на мостах и опорах",
+    "text": "Чёрно-белые полоски по нижнему краю моста или тоннеля предупреждают: до дороги меньше <strong>5 м</strong>, высокая машина может задеть.",
+    "figures": [],
     "facts": []
    },
    {
@@ -1494,8 +2125,36 @@
     "facts": []
    },
    {
+    "title": "Какую полосу занять",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>В городе</strong>: любую удобную в своём направлении.",
+     "<strong>Вне города</strong> и там, где можно быстрее 80 км/ч: ближе к правому краю. Левую не занимай, если правая свободна.",
+     "<strong>Три полосы и больше</strong> в одну сторону: крайняя левая только для обгона, поворота налево, разворота или когда остальные заняты."
+    ]
+   },
+   {
+    "title": "Встречная полоса",
+    "text": "Сторону определяет разметка, а без неё мысленно дели дорогу пополам.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Четыре полосы и больше</strong>: на встречную нельзя никогда.",
+     "<strong>Три полосы, средняя общая</strong>: на неё выезжают только для обгона, объезда, поворота налево и разворота. На крайнюю левую нельзя.",
+     "<strong>Две проезжие части</strong>: на чужую не выезжай."
+    ]
+   },
+   {
     "title": "Займи крайнее положение",
     "text": "Направо поворачивают из крайнего правого положения, налево и на разворот из крайнего левого. Исключение: въезд на круг.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Куда попасть после поворота",
+    "text": "<strong>Направо</strong>: прижмись к правому краю и поверни по короткой дуге. <strong>Налево</strong>: поверни так, чтобы не оказаться на встречной стороне новой дороги.",
     "figures": [],
     "facts": []
    },
@@ -1511,8 +2170,44 @@
     "facts": []
    },
    {
+    "title": "Выезд со двора и на двор",
+    "text": "Выезжаешь со двора, парковки или заправки: уступи <strong>всем</strong>, и машинам, и пешеходам. Съезжаешь с дороги во двор: уступи <strong>пешеходам и велосипедистам</strong>, чей путь пересекаешь.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Налево или разворот вне перекрёстка",
+    "text": "Уступи <strong>встречным</strong> и трамваю, который едет в твою сторону. Дорога узкая и ты разворачиваешься от правого края: уступи и тем, кто едет <strong>сзади</strong>.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Трамвайные пути",
+    "text": "По путям своего направления ехать можно, если остальные полосы заняты, а ещё для объезда, обгона, поворота налево и разворота. Налево с такой дороги поворачивают прямо с путей. Трамваю не мешай. На <strong>встречные пути</strong> выезжать нельзя.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Полосы разгона и торможения",
+    "text": "Съезжаешь: сначала <strong>перестройся</strong> на полосу торможения, потом снижай скорость. Выезжаешь: разгонись на полосе разгона и <strong>уступи</strong> тем, кто уже едет по дороге.",
+    "figures": [],
+    "facts": []
+   },
+   {
     "title": "Где нельзя разворачиваться",
     "text": "Переход, тоннель, мост и под ним, переезд, остановка и место, где видно меньше <strong>100 м</strong>. Задним ходом там тоже нельзя, а ещё на <strong>перекрёстке</strong> и <strong>автомагистрали</strong>.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Задний ход",
+    "text": "Можно, если никому не мешаешь. Плохо видно: попроси кого-нибудь помочь. На перекрёстке, автомагистрали и во всех местах, где запрещён разворот, сдавать назад нельзя.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Непонятно, кто первый",
+    "text": "Пути пересекаются, а правила очереди нет: уступи тому, кто <strong>справа</strong>. Так на парковке, во дворе и при одновременном перестроении.",
     "figures": [],
     "facts": []
    },
@@ -1662,6 +2357,31 @@
     ]
    },
    {
+    "title": "С прицепом и на буксире",
+    "text": "С прицепом это предел вне города, в городе остаётся 60. А на буксире больше 50 нельзя <strong>нигде</strong>.",
+    "figures": [],
+    "facts": [
+     {
+      "value": "80 км/ч",
+      "label": "Лёгкий прицеп, до 750 кг"
+     },
+     {
+      "value": "70 км/ч",
+      "label": "Тяжёлый прицеп, категория BE"
+     },
+     {
+      "value": "50 км/ч",
+      "label": "Тянешь другую машину"
+     }
+    ]
+   },
+   {
+    "title": "Знак и твой предел",
+    "text": "На знаке 100, а твоей машине с прицепом можно 80: едешь <strong>80</strong>. Знак не поднимает предел твоей категории. И наоборот: знак меньше предела, выполняй знак. В городе знак может разрешить больше 60.",
+    "figures": [],
+    "facts": []
+   },
+   {
     "title": "Остановка длиннее, чем кажется",
     "text": "Сначала ты <strong>замечаешь</strong> опасность, машина ещё едет. Потом тормозишь. Скорость выросла вдвое: тормозной путь примерно <strong>вчетверо</strong>.",
     "figures": [
@@ -1673,8 +2393,72 @@
     "facts": []
    },
    {
+    "title": "Три слова про остановку",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Время реакции</strong>: от момента, когда увидел опасность, до начала действия.",
+     "<strong>Тормозной путь</strong>: от нажатия на тормоз до полной остановки.",
+     "<strong>Остановочный путь</strong>: всё вместе, от «увидел» до «стою»."
+    ]
+   },
+   {
+    "title": "Что удлиняет тормозной путь",
+    "text": "Скорость, мокрая или скользкая дорога, стёртые шины, прицеп без своих тормозов. Чем быстрее едешь, тем <strong>хуже шины держат дорогу</strong>.",
+    "figures": [],
+    "facts": []
+   },
+   {
     "title": "Держи дистанцию",
     "text": "Она должна спасти, если передний резко встанет. Дождь, снег, туман, темнота: скорость меньше, дистанция больше. Самое скользкое время: <strong>начало дождя</strong>. Самый частый лёд: <strong>мосты и эстакады</strong>.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Дистанция в секундах",
+    "text": "Заметь столб, который проехала машина впереди, и считай секунды до него. Эти числа спрашивают в билетах.",
+    "figures": [],
+    "facts": [
+     {
+      "value": "2 секунды",
+      "label": "Город, обычная дорога"
+     },
+     {
+      "value": "3 секунды",
+      "label": "Вне города"
+     },
+     {
+      "value": "6 секунд",
+      "label": "Город, лёд"
+     },
+     {
+      "value": "9 секунд",
+      "label": "Вне города, лёд"
+     }
+    ]
+   },
+   {
+    "title": "Скорость обманывает",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "Чем быстрее едешь, тем <strong>уже</strong> видишь: пропадает то, что по бокам.",
+     "Долго едешь быстро: кажется, что скорость <strong>меньше</strong>, чем на самом деле.",
+     "Ночью встречная машина кажется <strong>медленнее</strong>, чем она есть.",
+     "В повороте скорость сильнее тянет машину <strong>наружу</strong>."
+    ]
+   },
+   {
+    "title": "Ночью и в тумане",
+    "text": "Выбирай скорость так, чтобы остановиться <strong>в пределах того, что видишь</strong>. Видно на 50 метров: остановочный путь должен быть короче.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "В потоке",
+    "text": "Безопаснее всего ехать <strong>со скоростью потока</strong>. Боковой интервал увеличивай на скорости, на скользкой дороге и рядом с велосипедом.",
     "figures": [],
     "facts": []
    },
@@ -1811,6 +2595,12 @@
   "signCode": "3.20",
   "cards": [
    {
+    "title": "Что считается обгоном",
+    "text": "Ты выехал из своей полосы, проехал вперёд другой машины и <strong>вернулся</strong> обратно. Если соседняя полоса просто едет быстрее, это не обгон.",
+    "figures": [],
+    "facts": []
+   },
+   {
     "title": "Обгоняют слева",
     "text": "Перед обгоном проверь: сзади тебя <strong>никто не начал</strong> обгон, передний <strong>не включил</strong> левый поворотник, встречная <strong>свободна</strong>, и ты успеешь вернуться.",
     "figures": [
@@ -1822,8 +2612,25 @@
     "facts": []
    },
    {
+    "title": "Предупреди о намерении",
+    "text": "Кроме поворотника можно подать сигнал. Преимущества он не даёт.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>В городе днём</strong>: коротко мигни фарами.",
+     "<strong>В городе ночью</strong>: переключи ближний на дальний несколько раз.",
+     "<strong>Вне города</strong>: можно и светом, и звуком."
+    ]
+   },
+   {
     "title": "Исключение: справа",
     "text": "Справа обгоняют только того, кто показал левый поворот и уже сместился налево.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Ещё одно исключение: трамвай",
+    "text": "Трамвай, который едет посередине дороги, обгоняют <strong>справа</strong>. На односторонней дороге можно и слева.",
     "figures": [],
     "facts": []
    },
@@ -1847,8 +2654,32 @@
     "facts": []
    },
    {
+    "title": "Обгон у перехода",
+    "text": "Машина впереди подъезжает к переходу или встала перед ним. Обгонять её можно только <strong>на малой скорости</strong>, чтобы сразу остановиться. Если по переходу идут люди, обгон запрещён.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Передумал",
+    "text": "Появилась опасность, которой не было видно, или ты не уверен: <strong>прекрати обгон</strong> и вернись. Те, кто сзади, обязаны тебя пустить.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Почему обгон опасен",
+    "text": "Чаще всего ошибаются так: держат мало дистанции и плохо смотрят на встречных. Встречная машина кажется <strong>медленнее</strong>, чем едет на самом деле.",
+    "figures": [],
+    "facts": []
+   },
+   {
     "title": "Тебя обгоняют",
     "text": "Не ускоряйся и держись правее. Помоги человеку закончить.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Препятствие на твоей стороне",
+    "text": "Яма, ремонт или стоящая машина на твоей половине: <strong>уступаешь ты</strong>. Сбрось скорость или остановись и пропусти встречных.",
     "figures": [],
     "facts": []
    },
@@ -1861,6 +2692,24 @@
       "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.14\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M28 52 76 76H28Z\" fill=\"#17191c\"/><text x=\"58\" y=\"54\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#17191c\" font-family=\"inherit\">12%</text></svg>"
      }
     ],
+    "facts": []
+   },
+   {
+    "title": "Кому сдавать назад",
+    "text": "Разъехаться не вышло, кто-то должен отъехать. Назад сдаёт тот, кому <strong>легче</strong>.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "Машина с прицепом остаётся, остальные отъезжают.",
+     "Легковая отъезжает перед тяжёлой машиной.",
+     "Грузовик и легковая отъезжают перед автобусом.",
+     "Машины одинаковые: отъезжает тот, кто едет <strong>вниз</strong>. Если место для разъезда рядом с тем, кто едет вверх, то он."
+    ]
+   },
+   {
+    "title": "Стоит машина с маячком",
+    "text": "На дороге стоит полиция с синим маячком или дорожники с оранжевым. Объезжать их можно <strong>и справа, и слева</strong>, даже если знак или разметка против.",
+    "figures": [],
     "facts": []
    }
   ],
@@ -1991,7 +2840,7 @@
   "cards": [
    {
     "title": "Остановка или стоянка?",
-    "text": "<strong>Остановка</strong>: ненадолго, высадить или посадить. <strong>Стоянка</strong>: оставить машину. Где нельзя остановиться, там нельзя и стоять.",
+    "text": "Разница во времени и цели. Где нельзя остановиться, там нельзя и стоять.",
     "figures": [
      {
       "kind": "sign",
@@ -2002,7 +2851,46 @@
       "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 3.28\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#fff\"/><circle cx=\"50\" cy=\"50\" r=\"41\" fill=\"#1f5fb4\" stroke=\"#d5232b\" stroke-width=\"10\"/><path d=\"M22 22 78 78\" stroke=\"#d5232b\" stroke-width=\"8\"/></svg>"
      }
     ],
+    "facts": [],
+    "items": [
+     "<strong>Остановка</strong>: до <strong>5 минут</strong>. Или дольше, если садятся люди либо грузят вещи.",
+     "<strong>Стоянка</strong>: дольше <strong>5 минут</strong> без посадки и погрузки.",
+     "<strong>Вынужденная остановка</strong>: машина сломалась, человеку плохо, на дороге препятствие."
+    ]
+   },
+   {
+    "title": "Где встать",
+    "text": "Справа, у края, в один ряд. Слева можно на односторонней улице и в городе на дороге с одной полосой в каждую сторону без трамвая посередине.",
+    "figures": [],
     "facts": []
+   },
+   {
+    "title": "Где нельзя даже остановиться",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "На переходе и ближе <strong>5 м</strong> перед ним.",
+     "На перекрёстке и ближе <strong>5 м</strong> от его края.",
+     "На мосту и эстакаде, если в твою сторону <strong>две полосы или меньше</strong>.",
+     "Под мостом и в тоннеле, кроме специальных мест.",
+     "На трамвайных путях и рядом, если мешаешь трамваю.",
+     "На велодорожке, полосе автобусов и тротуаре, если знак не разрешает.",
+     "Там, где машина закроет другим светофор или знак."
+    ]
+   },
+   {
+    "title": "Где нельзя только стоять",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "Ближе <strong>50 м</strong> от железнодорожного переезда.",
+     "На выезде со двора.",
+     "На месте для людей с инвалидностью.",
+     "Там, где заблокируешь чужую машину.",
+     "Вне города на главной дороге, прямо на проезжей части."
+    ]
    },
    {
     "title": "Числа на память",
@@ -2036,8 +2924,31 @@
     ]
    },
    {
-    "title": "Где встать",
-    "text": "Справа, у края, в один ряд. Слева можно на односторонней улице и в городе на дороге с одной полосой в каждую сторону без трамвая посередине.",
+    "title": "Остановка автобуса",
+    "text": "Автобус высаживает людей: объезжай медленно и будь готов остановиться. В городе автобус включил поворотник и отъезжает: <strong>притормози и пропусти его</strong>.",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 5.16\"><rect x=\"15\" y=\"2\" width=\"70\" height=\"96\" rx=\"8\" fill=\"#fff\"/><rect x=\"18\" y=\"5\" width=\"64\" height=\"90\" rx=\"6\" fill=\"#1f5fb4\"/><rect x=\"24\" y=\"24\" width=\"52\" height=\"46\" rx=\"3\" fill=\"#fff\"/><g transform=\"translate(50 47) scale(0.85)\"><rect x=\"-26\" y=\"-14\" width=\"52\" height=\"25\" rx=\"4\" fill=\"#17191c\"/><path d=\"M-22-9H-11V0H-22ZM-8-9H3V0H-8ZM6-9H17V0H6Z\" fill=\"#fff\"/><circle cx=\"-14\" cy=\"12\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"12\" r=\"6\" fill=\"#17191c\" stroke=\"#fff\" stroke-width=\"2\"/></g></svg>"
+     }
+    ],
+    "facts": []
+   },
+   {
+    "title": "Сломался там, где стоять нельзя",
+    "text": "Включи <strong>аварийку</strong>, выставь <strong>знак</strong> и постарайся убрать машину с дороги. Подробнее об этом в теме про свет и аварийку.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Стоянка в темноте",
+    "text": "Стоишь на дороге ночью или в тумане: оставь включёнными <strong>габаритные огни</strong> спереди и сзади. Выключить можно, если улица хорошо освещена или ты стоишь за пределами дороги и твёрдой обочины.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Долгий отдых",
+    "text": "Вне города ночевать или долго отдыхать можно только <strong>на площадке или за пределами дороги</strong>. Уходя, закрой машину и убедись, что она не покатится.",
     "figures": [],
     "facts": []
    },
@@ -2195,6 +3106,12 @@
     "facts": []
    },
    {
+    "title": "Кто может быть регулировщиком",
+    "text": "Обычно полицейский. Но слушаться нужно и других: дорожных рабочих, сотрудников переезда, спасателей, скорую, <strong>взрослого, который ведёт детей</strong> через дорогу.",
+    "figures": [],
+    "facts": []
+   },
+   {
     "title": "Рука вверх",
     "text": "<strong>Стоп всем</strong>, со всех сторон. Уже на перекрёстке? Закончи проезд.",
     "figures": [
@@ -2234,6 +3151,30 @@
    {
     "title": "Как запомнить",
     "text": "Рука вперёд — и его левый бок открыт. Ты слева от него: свобода. Ты перед ним: он показывает жезлом, уходи направо.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Где остановиться",
+    "text": "У <strong>стоп-линии</strong>. Её нет: на перекрёстке перед краем пересекаемой дороги, у перехода перед ним. Если регулировщик показал на тебя рукой или сказал в громкоговоритель, встань <strong>там, где он указал</strong>.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Свисток и красный огонь",
+    "text": "<strong>Свисток</strong> только привлекает внимание, сам он ничего не запрещает. <strong>Красный огонь</strong>, которым машут в твою сторону: стой.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Разрешил сразу двоим",
+    "text": "Регулировщик открыл путь и тебе, и другому, а пути пересекаются. Дальше решайте как на <strong>нерегулируемом</strong> перекрёстке: знаки приоритета, помеха справа, налево уступает встречным.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Пешеходы и трамвай",
+    "text": "Руки в стороны: пешеходы идут там же, где едут машины, <strong>вдоль рук</strong>. Рука вперёд: пешеходы идут <strong>за его спиной</strong>. Трамвай при руках в стороны едет только прямо, при руке вперёд слева от регулировщика только налево.",
     "figures": [],
     "facts": []
    }
@@ -2381,8 +3322,32 @@
     "facts": []
    },
    {
+    "title": "Огни на переезде",
+    "text": "Мигает <strong>красный</strong>: стой. Мигает <strong>жёлтый</strong>: можно, осторожно. Ничего не горит: сам посмотри, нет ли поезда. Поезд прошёл, но красный ещё мигает: <strong>жди</strong>.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Чего нельзя на переезде",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "Объезжать по встречной тех, кто ждёт.",
+     "Самому поднимать шлагбаум.",
+     "Останавливаться, разворачиваться, сдавать назад.",
+     "Обгонять на переезде и ближе <strong>100 м</strong> перед ним."
+    ]
+   },
+   {
     "title": "Заглох на рельсах",
     "text": "Сначала <strong>высади пассажиров</strong>. Потом пробуй убрать машину. Не выходит: отправь людей вдоль путей предупредить поезд, сам подавай сигналы.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Сигналы на рельсах",
+    "text": "<strong>Тревога</strong>: один длинный гудок и три коротких, снова и снова. <strong>Стоп поезду</strong>: круговые движения рукой, днём с яркой тканью, ночью с фонарём. Людей отправляют на <strong>1 км</strong> в обе стороны. Если помощник один, то туда, где путь видно хуже.",
     "figures": [],
     "facts": []
    },
@@ -2396,6 +3361,41 @@
      }
     ],
     "facts": []
+   },
+   {
+    "title": "Кому нельзя на автомагистраль",
+    "text": "Пешеходам, велосипедам, мопедам, самокатам, животным и машинам, которые по конструкции едут не быстрее <strong>40 км/ч</strong>. Тянуть сломанную машину на верёвке тоже нельзя: с магистрали уходят <strong>на ближайшем съезде</strong>.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Заезд и съезд",
+    "text": "Заезжая, разгонись на полосе разгона и <strong>уступи</strong> тем, кто уже на магистрали. Съезжая, заранее займи правую полосу, потом полосу торможения и только там снижай скорость.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Сломался на автомагистрали",
+    "text": "Убери машину с проезжей части. Не получается сразу: включи <strong>аварийку</strong> и выставь <strong>знак</strong> на достаточном расстоянии.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Тоннель",
+    "text": "",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.32\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M30 76V60Q30 44 50 44T70 60V76H62V62Q62 52 50 52T38 62V76Z\" fill=\"#17191c\"/></svg>"
+     }
+    ],
+    "facts": [],
+    "items": [
+     "Включи ближний или дальний свет, <strong>даже если тоннель освещён</strong>.",
+     "Не разворачивайся и не сдавай назад.",
+     "Останавливайся только при аварии или опасности, лучше в специальном месте.",
+     "Стоишь долго: заглуши мотор."
+    ]
    },
    {
     "title": "Жилая зона и двор",
@@ -2548,6 +3548,61 @@
     "facts": []
    },
    {
+    "title": "Когда выключить дальний",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "Навстречу едет машина: не позже чем за <strong>150 м</strong>.",
+     "Дорога в городе хорошо освещена.",
+     "Подъезжаешь к <strong>концу подъёма</strong>: за ним может быть кто-то.",
+     "Можешь ослепить кого угодно, даже поезд или корабль рядом с дорогой."
+    ]
+   },
+   {
+    "title": "Чтобы не ослепило",
+    "text": "Встречная светит в глаза: смотри на <strong>правый край</strong> дороги. Совсем ничего не видно: остановись и жди, пока глаза привыкнут.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Противотуманные фары",
+    "text": "Их включают <strong>вместе</strong> с ближним или дальним: в тумане, в снегопад, на узкой извилистой дороге. Ночью в сильный снег лучше всего видно с ближним и противотуманными.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Цвет огней",
+    "text": "Красных огней спереди и белых сзади ставить нельзя.",
+    "figures": [],
+    "facts": [
+     {
+      "value": "Белый, жёлтый",
+      "label": "Противотуманные спереди"
+     },
+     {
+      "value": "Красный",
+      "label": "Противотуманные сзади"
+     },
+     {
+      "value": "Красный",
+      "label": "Габариты сзади"
+     }
+    ]
+   },
+   {
+    "title": "Свет днём",
+    "text": "Днём ближний обязателен, когда едешь в колонне, везёшь группу детей, негабаритный или опасный груз и когда буксируешь машину.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Ночью свет погас",
+    "text": "Фары или задние габариты не горят, а дорога не освещена: <strong>дальше ехать нельзя</strong>.",
+    "figures": [],
+    "facts": []
+   },
+   {
     "title": "Аварийка и треугольник",
     "text": "ДТП или вынужденная остановка в опасном месте: сначала <strong>аварийка</strong>, сразу потом <strong>знак</strong>. В городе не ближе <strong>15 м</strong>, вне города не ближе <strong>30 м</strong>.",
     "figures": [
@@ -2571,8 +3626,47 @@
     "facts": []
    },
    {
+    "title": "Когда буксировать нельзя",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "Две машины сразу. И если у тебя самого <strong>есть прицеп</strong>.",
+     "На сцепке, если у машины <strong>не работает руль</strong>. Только на эвакуаторе или с частичной погрузкой.",
+     "На тросе, если на дороге лёд или <strong>не работают тормоза</strong>. С такими тормозами можно на жёсткой сцепке, но только машину хотя бы вдвое легче твоей.",
+     "Мотоцикл без коляски, и на таком мотоцикле тоже."
+    ]
+   },
+   {
+    "title": "Люди и флажки",
+    "text": "На тросе за рулём буксируемой машины <strong>обязательно</strong> сидит водитель. Трос отмечают минимум <strong>двумя</strong> флажками. У буксируемой не работает аварийка: закрепи сзади знак аварийной остановки. Скорость до <strong>50 км/ч</strong>.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Груз торчит",
+    "text": "Дальше этих границ нужен красно-белый знак, а в темноте ещё огни: спереди белый, сзади красный.",
+    "figures": [],
+    "facts": [
+     {
+      "value": "1 м",
+      "label": "Спереди или сзади"
+     },
+     {
+      "value": "0,4 м",
+      "label": "Сбоку от габарита"
+     }
+    ]
+   },
+   {
     "title": "Синий маячок и сирена",
     "text": "Скорая, полиция, пожарные: <strong>освободи дорогу</strong>, если нужно, остановись. Оранжевый маячок преимущества не даёт, но просит осторожности.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Когда у спецмашины нет приоритета",
+    "text": "Преимущество дают <strong>синий маячок и сирена вместе</strong>. Едет без них: обычная машина по обычным правилам. Стоит с синим маячком: проезжай медленно, чтобы сразу остановиться. Машине, которую она сопровождает, тоже уступи.",
     "figures": [],
     "facts": []
    }
@@ -2721,10 +3815,51 @@
     "facts": []
    },
    {
+    "title": "Не вставай на переходе",
+    "text": "За переходом пробка: подожди <strong>перед ним</strong>. Въезжать можно, только если точно проедешь без остановки. Выходя со двора и сворачивая во двор, пешеходов тоже пропускай.",
+    "figures": [],
+    "facts": []
+   },
+   {
     "title": "Соседняя машина встала у перехода",
     "text": "Скорее всего, она кого-то пропускает, а тебе не видно. Не проезжай, пока не убедишься, что людей нет.",
     "figures": [],
     "facts": []
+   },
+   {
+    "title": "Автобус на остановке",
+    "text": "Из-за автобуса могут выйти люди. Объезжай медленно. Если на автобусе жёлтый знак с детьми, будь <strong>особенно</strong> осторожен: скорость такая, чтобы остановиться без резкого торможения.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Дети у дороги",
+    "text": "Ребёнок не умеет оценить скорость машины. Мяч выкатился на дорогу: за ним <strong>выбежит ребёнок</strong>. Дети играют на тротуаре: сбрось скорость и держи ногу у тормоза.",
+    "figures": [
+     {
+      "kind": "sign",
+      "svg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"Знак 1.24\"><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#fff\" stroke-width=\"11\" stroke-linejoin=\"round\"/><path d=\"M50 9 94 86H6Z\" fill=\"#d5232b\" stroke=\"#d5232b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M50 23 82 79H18Z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(41 62) scale(0.5)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#17191c\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g transform=\"translate(60 64) scale(0.46)\"><circle cx=\"0\" cy=\"-26\" r=\"6\" fill=\"#17191c\"/><path d=\"M0-17-2 2M-2 2 9 13 10 26M-2 2-7 14-16 24M0-15 11-6 17 1M-1-15-11-7-13 3\" fill=\"none\" stroke=\"#17191c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g></svg>"
+     }
+    ],
+    "facts": []
+   },
+   {
+    "title": "Белая трость",
+    "text": "Незрячему с белой тростью или собакой-поводырём уступай <strong>всегда</strong>, даже вне перехода.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Как должен идти пешеход",
+    "text": "Ты и сам пешеход, и про это есть билеты.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "По переходу, а если его нет, то по перекрёстку, вдоль тротуаров.",
+     "Ни перехода, ни перекрёстка не видно: прямо поперёк дороги, где она просматривается в обе стороны и нет ограждения.",
+     "Не успел перейти: жди на островке или на линии между потоками.",
+     "Вне города: по обочине <strong>навстречу</strong> машинам. С велосипедом в руках или в коляске: по <strong>правой</strong> стороне."
+    ]
    },
    {
     "title": "Дети в машине",
@@ -2733,8 +3868,20 @@
     "facts": []
    },
    {
-    "title": "Белая трость",
-    "text": "Незрячему с белой тростью или собакой-поводырём уступай <strong>всегда</strong>, даже вне перехода.",
+    "title": "Пассажиры",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "Пристёгнуты и ты, и пассажиры. Исключение: в машине по конструкции <strong>нет ремней</strong>.",
+     "Детей возят только <strong>сидя</strong>.",
+     "Садятся и выходят со стороны тротуара. Со стороны дороги только если иначе нельзя и никому не мешаешь.",
+     "Людей не больше, чем позволяет машина, и так, чтобы они не закрывали обзор."
+    ]
+   },
+   {
+    "title": "Пешеходная зона",
+    "text": "В жилой и пешеходной зоне пешеходы <strong>главнее машин</strong>. Но и они не должны мешать машинам без причины.",
     "figures": [],
     "facts": []
    }
@@ -2855,14 +4002,85 @@
     "facts": []
    },
    {
+    "title": "Кто везёт пострадавшего",
+    "text": "Вызови скорую и жди на месте. Ждать нельзя: отправь человека <strong>попутной машиной</strong>. Её нет: вези сам, покажи в больнице документы и вернись. Не вези, если дорога может ему навредить.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Что сказать скорой",
+    "text": "Точное место и ориентир, сколько пострадавших, их пол и примерный возраст, в сознании ли они, дышат ли, есть ли сильная кровь.",
+    "figures": [],
+    "facts": []
+   },
+   {
     "title": "Человек без сознания",
     "text": "Проверь дыхание. <strong>Дышит</strong>: на бок, следи. <strong>Не дышит</strong>: 112 и массаж сердца, 30 нажатий и 2 вдоха, 100–120 нажатий в минуту.",
     "figures": [],
     "facts": []
    },
    {
+    "title": "Порядок проверки в билетах",
+    "text": "Сознание, дыхание, пульс на шее.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Нет дыхания и пульса</strong>: искусственное дыхание и массаж сердца.",
+     "<strong>Нет дыхания, пульс есть</strong>: только искусственное дыхание. Пульс проверяй каждые <strong>2 минуты</strong>."
+    ]
+   },
+   {
+    "title": "Кровь: какая она",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Артерия</strong>: алая, бьёт толчками. Опасно для жизни через <strong>10–15 минут</strong>. Жгут <strong>выше раны</strong>, запиши точное время. Ранена голень: жгут на бедро. Предплечье: выше локтя.",
+     "<strong>Вена</strong>: тёмная, течёт медленно и ровно.",
+     "<strong>Нос</strong>: посади, голову наклони <strong>вперёд</strong>, на нос холод."
+    ]
+   },
+   {
+    "title": "Перелом",
+    "text": "Шина держит кость неподвижно. Нет шины: сломанную ногу привяжи к здоровой, между ними положи мягкое. Руку согни в локте, подвесь на шею и привяжи к телу.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Как перевозить",
+    "text": "Эти пары часто спрашивают.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Рёбра, грудина</strong>: сидя или полусидя.",
+     "<strong>Ключица</strong>: сидя.",
+     "<strong>Живот</strong>: на спине, колени согнуты.",
+     "<strong>Позвоночник</strong>: на спине, на ровном и твёрдом.",
+     "<strong>Сотрясение, травма головы</strong>: на боку.",
+     "<strong>Таз, бедро</strong>: на спине, под колени валик."
+    ]
+   },
+   {
+    "title": "Ожог, рана, глаз",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Ожог с пузырями</strong>: пузыри не вскрывай, прилипшую одежду не отрывай, накрой стерильным.",
+     "<strong>Кислота</strong>: смой большим количеством воды.",
+     "<strong>Рана</strong>: йод только на кожу <strong>вокруг</strong>, сверху чистая повязка.",
+     "<strong>Подавился</strong>: несколько ударов по спине. Не помогло: обхвати сзади и резко нажми на живот внутрь и вверх."
+    ]
+   },
+   {
     "title": "Чего не делать",
     "text": "Не вытаскивай человека без угрозы огня или взрыва: можно повредить позвоночник. Сильная кровь: <strong>прижми рану</strong>. Не давай лекарств и еды.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Билеты и современная помощь",
+    "text": "Часть билетов старая и расходится с тем, чему учат сейчас. Например, человек без сознания: верный ответ «на спину, поднять ноги, дать нашатырь». Но если у него травма головы, то «на бок». <strong>На экзамене отвечай по билету</strong>, а в жизни звони 112 и делай то, что скажет диспетчер.",
     "figures": [],
     "facts": []
    }
@@ -2978,16 +4196,99 @@
     "facts": []
    },
    {
+    "title": "Машину занесло",
+    "text": "Сначала <strong>отпусти тормоз</strong>, если занос начался от него. Потом плавно поверни руль <strong>в сторону заноса</strong>.",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Передний привод</strong>: чуть прибавь газ.",
+     "<strong>Задний привод</strong>: чуть убавь газ.",
+     "Короткий скользкий участок на прямой: не меняй ни скорость, ни направление."
+    ]
+   },
+   {
+    "title": "Торможение",
+    "text": "<strong>ABS</strong> не даёт колёсам заблокироваться, поэтому машина слушается руля. Без ABS нажимай педаль <strong>короткими толчками</strong>. После глубокой лужи тормоза мокрые: просуши их несколькими лёгкими нажатиями на ходу.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Дождь и лужи",
+    "text": "Скользко уже <strong>в начале дождя</strong>: вода смешивается с грязью. В луже машину труднее вести и остановить. Пешеходы под дождём спешат и могут шагнуть на дорогу внезапно.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Спуск и подъём",
+    "text": "На крутом спуске тормози <strong>двигателем</strong>: чем круче, тем <strong>ниже</strong> передача. На подъёме отпускай ручник <strong>одновременно</strong> с началом движения.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Поворот и устойчивость",
+    "text": "Резкий тормоз или высокая скорость в повороте приводят к заносу. Машина устойчивее, когда центр тяжести <strong>низко</strong>. По билетам устойчивее всего она без пассажиров и груза. Задние колёса в повороте идут ближе к центру, чем передние, поэтому не срезай угол.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Колёса съехали на мокрую обочину",
+    "text": "Не тормози. <strong>Плавно</strong> вернись на дорогу. По глубокому снегу езжай на низкой передаче без остановок и резких поворотов.",
+    "figures": [],
+    "facts": []
+   },
+   {
     "title": "Туман и темнота",
     "text": "Скорость меньше, дистанция больше. После яркого света глаза привыкают не сразу: первые секунды ты почти не видишь препятствий.",
     "figures": [],
     "facts": []
    },
    {
+    "title": "Туман обманывает",
+    "text": "В тумане кажется, что предметы <strong>дальше</strong>, чем они есть. А ночью встречная кажется медленнее. Оба раза спасает меньшая скорость.",
+    "figures": [],
+    "facts": []
+   },
+   {
+    "title": "Чужие ошибки",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "Грузовик поворачивает в узкую улицу: он может занять соседнюю полосу.",
+     "Стадо перешло дорогу: за ним могут идти отставшие.",
+     "Рядом стоит машина с открытой дверью: из-за неё может выйти человек."
+    ]
+   },
+   {
     "title": "Экономичная езда",
     "text": "Разгоняйся плавно, раньше включай высокую передачу, держи ровную скорость, следи за давлением в шинах. Долго стоишь: заглуши мотор. Так меньше и расход, и выхлоп.",
     "figures": [],
     "facts": []
+   },
+   {
+    "title": "Что увеличивает расход",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "Низкое давление в шинах. Ещё оно портит управление и греет шины.",
+     "Высокие обороты, рывки, поездки на короткое расстояние с холодным мотором.",
+     "Кондиционер, груз, пустой багажник на крыше.",
+     "Грязный воздушный фильтр."
+    ]
+   },
+   {
+    "title": "Выхлоп, шум, масло",
+    "text": "",
+    "figures": [],
+    "facts": [],
+    "items": [
+     "<strong>Чёрный дым</strong>: остановись и проверь машину.",
+     "<strong>Скрип металла при торможении</strong>: износились колодки.",
+     "Масло и аккумуляторы сдавай в переработку, машину мой на мойке.",
+     "Не сигналь, чтобы поздороваться, и следи за глушителем.",
+     "Не доливай бензин после щелчка пистолета."
+    ]
    },
    {
     "title": "Усталость",

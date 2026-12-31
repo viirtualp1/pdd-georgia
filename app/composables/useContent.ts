@@ -29,10 +29,18 @@ const topicById = new Map(topics.map(topic => [topic.id, topic]));
 const signByCode = new Map(signs.map(sign => [sign.code, sign]));
 const ticketByNumber = new Map(tickets.map(ticket => [ticket.number, ticket]));
 const ticketsByTopic = Map.groupBy(tickets, ticket => ticket.topic);
+const questionIdsByTopic = new Map(topics.map(({ id, questions }) => [id, [
+  ...questions.map(question => question.id),
+  ...(ticketsByTopic.get(id) ?? []).map(ticket => ticketId(ticket.number))
+]]));
 const lessonQuestionById = new Map(topics.flatMap(topic => topic.questions).map(question => [question.id, question]));
 
 export function ticketId (number: number) {
   return `ticket:${number}`;
+}
+
+export function isTicketId (id: string) {
+  return id.startsWith('ticket:');
 }
 
 export function signId (code: string) {
@@ -114,7 +122,7 @@ export function useContent () {
     return Boolean(ticket ?? sign) || lessonQuestionById.has(id);
   }
 
-  return { topics, signs, tickets, topicById, signByCode, ticketByNumber, ticketsByTopic, photoUrl, getQuestion, hasQuestion };
+  return { topics, signs, tickets, topicById, signByCode, ticketByNumber, questionIdsByTopic, photoUrl, getQuestion, hasQuestion };
 }
 
 function findSource (id: string) {

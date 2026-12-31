@@ -16,11 +16,18 @@ const hero = computed(() => {
   const topic = progressStore.nextTopic;
 
   if (topic) {
-    return { title: topic.title, figure: topic.icon, action: 'Начать урок', to: `/topics/${topic.id}` };
+    const isStarted = progressStore.topicProgress(topic.id).solved > 0;
+
+    return {
+      title: topic.title,
+      figure: topic.icon,
+      action: isStarted ? 'Продолжить' : 'Начать',
+      to: isStarted ? `/run?set=topic&topic=${topic.id}` : `/topics/${topic.id}`
+    };
   }
 
   return {
-    title: 'Уроки пройдены',
+    title: 'Все темы пройдены',
     figure: { kind: 'sign' as const, svg: signByCode.get(FINAL_SIGN)!.svg },
     action: 'Решать билеты',
     to: '/run?set=mixed'
@@ -35,7 +42,7 @@ const stages = computed(() => STAGES.map(stage => ({
 function toRow (topic: Topic) {
   const { solved, total } = progressStore.topicProgress(topic.id);
 
-  return { topic, value: solved ? `${solved}/${total}` : `${total}`, progress: solved / total };
+  return { topic, value: `${solved} из ${total}`, progress: solved / total };
 }
 
 useHead({ title: 'ПДД Грузии' });

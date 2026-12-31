@@ -13,7 +13,15 @@ const progressStore = useProgressStore();
 
 const topic = findTopic();
 
-const isLessonDone = computed(() => progressStore.isLessonDone(topic));
+const action = computed(() => {
+  const { solved, total } = progressStore.topicProgress(topic.id);
+
+  if (solved === total) {
+    return 'Повторить';
+  }
+
+  return solved ? 'Продолжить' : 'К вопросам';
+});
 
 function findTopic () {
   const found = topicById.get(String(route.params.id));
@@ -47,20 +55,11 @@ useHead({ title: topic.title });
         class="mt-12"
       />
     </main>
-    <ActionBar class="flex gap-2.5">
+    <ActionBar>
       <UButton
         :to="`/run?set=topic&topic=${topic.id}`"
-        label="Билеты"
-        :color="isLessonDone ? 'primary' : 'neutral'"
-        :variant="isLessonDone ? 'solid' : 'glass'"
-        class="flex-1"
-      />
-      <UButton
-        :to="`/run?set=lesson&topic=${topic.id}`"
-        label="Проверить себя"
-        :color="isLessonDone ? 'neutral' : 'primary'"
-        :variant="isLessonDone ? 'glass' : 'solid'"
-        class="flex-1"
+        :label="action"
+        block
       />
     </ActionBar>
   </div>

@@ -39,6 +39,16 @@ const props = defineProps<{
         class="text-lg leading-relaxed"
         v-html="card.text"
       />
+      <ul
+        v-if="card.items"
+        class="list-disc space-y-2 pl-5 text-lg leading-snug marker:text-dimmed"
+      >
+        <li
+          v-for="item in card.items"
+          :key="item"
+          v-html="item"
+        />
+      </ul>
     </section>
   </div>
 </template>
